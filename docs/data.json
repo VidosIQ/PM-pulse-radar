@@ -1,6 +1,6 @@
 {
-  "run_id": "20261209T061542Z",
-  "completed_at": "2026-12-09T06:15:42.220868+00:00",
+  "run_id": "20261209T204424Z",
+  "completed_at": "2026-12-09T20:44:24.307464+00:00",
   "is_trial": false,
   "parser_version": "github-1.0",
   "sources": [
@@ -13,11 +13,11 @@
         "url": "https://productradar.ru/",
         "final_url": "https://productradar.ru/",
         "status": 200,
-        "fetched_at": "2026-12-09T06:15:37.699501+00:00",
-        "sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc"
+        "fetched_at": "2026-12-09T20:44:18.683063+00:00",
+        "sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b"
       },
-      "data_fetched_at": "2026-12-09T06:15:37.699501+00:00",
-      "attempted_at": "2026-12-09T06:15:37.720991+00:00"
+      "data_fetched_at": "2026-12-09T20:44:18.683063+00:00",
+      "attempted_at": "2026-12-09T20:44:18.694891+00:00"
     },
     {
       "source": "Habr / Product Radar",
@@ -28,18 +28,18 @@
         "url": "https://habr.com/ru/companies/productradar/articles/",
         "final_url": "https://habr.com/ru/companies/productradar/articles/",
         "status": 200,
-        "fetched_at": "2026-12-09T06:15:38.794133+00:00",
-        "sha256": "c079efa2a01c06dbb35b14e3eaf5ded8c45ed80070e9f4135907623f6b1add62"
+        "fetched_at": "2026-12-09T20:44:20.428863+00:00",
+        "sha256": "b3ea7948f23612b741c4c74a7f264b448a665b389e59ca656da0553319732dec"
       },
       "metadata": {
         "url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "final_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "status": 200,
-        "fetched_at": "2026-12-09T06:15:39.748266+00:00",
-        "sha256": "b4e1e273b4dc09634aeaeb549822baa62764c822940b5efb28d807ccff73898c"
+        "fetched_at": "2026-12-09T20:44:21.470630+00:00",
+        "sha256": "fe5967ec6fc2fb199f45bc36f4c6bc980394ea3479302a894587b94f333b2666"
       },
-      "data_fetched_at": "2026-12-09T06:15:39.748266+00:00",
-      "attempted_at": "2026-12-09T06:15:39.750484+00:00"
+      "data_fetched_at": "2026-12-09T20:44:21.470630+00:00",
+      "attempted_at": "2026-12-09T20:44:21.472808+00:00"
     },
     {
       "source": "Show HN",
@@ -50,11 +50,11 @@
         "url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "final_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "status": 200,
-        "fetched_at": "2026-12-09T06:15:39.862817+00:00",
-        "sha256": "951c415284bcdc813fbc48c17945f30a6dbdd01b54ec31a3d95aa8d73733498d"
+        "fetched_at": "2026-12-09T20:44:21.687965+00:00",
+        "sha256": "3054f051af562ea00122a12b26bb520a57c26ce24718e9977ff4d1bf22a1e353"
       },
-      "data_fetched_at": "2026-12-09T06:15:42.220559+00:00",
-      "attempted_at": "2026-12-09T06:15:42.220845+00:00"
+      "data_fetched_at": "2026-12-09T20:44:24.307181+00:00",
+      "attempted_at": "2026-12-09T20:44:24.307436+00:00"
     }
   ],
   "records": [
@@ -64,7 +64,7 @@
       "title": "Сеометрия",
       "source_url": "https://productradar.ru/product/seometriya/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -77,15 +77,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 131,
-      "comments_count": 10,
+      "metric_value": 164,
+      "comments_count": 18,
       "evidence": {
         "title": "Сеометрия",
-        "data_votes": "131",
-        "comments_text": "10",
+        "data_votes": "164",
+        "comments_text": "18",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "5558"
     },
     {
@@ -94,28 +94,28 @@
       "title": "SEOfetcher",
       "source_url": "https://productradar.ru/product/seofetcher/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
       "description": "Полный отчёт сайта: SEO, GEO, AEO, структура и нормы 152-ФЗ. Редактор отчетов и файл без знака",
       "categories": [
-        "🤝Ищу партнерства и коллабы",
-        "🔥Хочу максимальную прожарку",
+        "Инструменты для владельцев сайтов",
         "Нейросети для маркетинга и продаж",
         "Сервисы для продвижения бизнеса",
-        "Инструменты для владельцев сайтов"
+        "🔥Хочу максимальную прожарку",
+        "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 58,
-      "comments_count": 8,
+      "metric_value": 89,
+      "comments_count": 10,
       "evidence": {
         "title": "SEOfetcher",
-        "data_votes": "58",
-        "comments_text": "8",
+        "data_votes": "89",
+        "comments_text": "10",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "13563"
     },
     {
@@ -124,7 +124,7 @@
       "title": "Reedle",
       "source_url": "https://productradar.ru/product/reedle/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -134,15 +134,15 @@
         "Изучение английского языка"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 56,
+      "metric_value": 58,
       "comments_count": 9,
       "evidence": {
         "title": "Reedle",
-        "data_votes": "56",
+        "data_votes": "58",
         "comments_text": "9",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "20813"
     },
     {
@@ -151,7 +151,7 @@
       "title": "okchinese.ru",
       "source_url": "https://productradar.ru/product/okchinese-ru/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -164,15 +164,15 @@
         "Сервисы и инструменты для образования"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 33,
+      "metric_value": 34,
       "comments_count": 2,
       "evidence": {
         "title": "okchinese.ru",
-        "data_votes": "33",
+        "data_votes": "34",
         "comments_text": "2",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "19799"
     },
     {
@@ -181,7 +181,7 @@
       "title": "Кивок",
       "source_url": "https://productradar.ru/product/kivok/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -203,8 +203,38 @@
         "comments_text": "12",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "18321"
+    },
+    {
+      "source": "Product Radar",
+      "record_type": "product_listing",
+      "title": "Фотомастерская ФОТОЦВЕТ",
+      "source_url": "https://productradar.ru/product/fotomasterskaya-fotoczvet/",
+      "collection_url": "https://productradar.ru/",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
+      "published_at": null,
+      "period": "2026-12-07/2026-12-13",
+      "product_url": null,
+      "description": "ИИ-сервис для реставрации, обработки фотографий и автоматического создания печатных фотокниг",
+      "categories": [
+        "💰Рассматриваю финансирование",
+        "🤝Ищу партнерства и коллабы",
+        "🔥Хочу максимальную прожарку",
+        "Нейросети для картинок",
+        "Графические и видео-редакторы"
+      ],
+      "metric_name": "Product Radar votes (data-votes)",
+      "metric_value": 23,
+      "comments_count": 0,
+      "evidence": {
+        "title": "Фотомастерская ФОТОЦВЕТ",
+        "data_votes": "23",
+        "comments_text": "0",
+        "period_datetime": "2026-12-07/2026-12-13"
+      },
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
+      "source_id": "20834"
     },
     {
       "source": "Product Radar",
@@ -212,7 +242,7 @@
       "title": "Klava AI Keyboard",
       "source_url": "https://productradar.ru/product/klava-ai-keyboard/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -223,15 +253,15 @@
         "Нейросети для текстов и документов"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 18,
-      "comments_count": 1,
+      "metric_value": 23,
+      "comments_count": 2,
       "evidence": {
         "title": "Klava AI Keyboard",
-        "data_votes": "18",
-        "comments_text": "1",
+        "data_votes": "23",
+        "comments_text": "2",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "20811"
     },
     {
@@ -240,7 +270,7 @@
       "title": "KARETA",
       "source_url": "https://productradar.ru/product/kareta/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -252,15 +282,15 @@
         "Сообщества и медиа"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 18,
+      "metric_value": 21,
       "comments_count": 0,
       "evidence": {
         "title": "KARETA",
-        "data_votes": "18",
+        "data_votes": "21",
         "comments_text": "0",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "20043"
     },
     {
@@ -269,7 +299,7 @@
       "title": "Замдир",
       "source_url": "https://productradar.ru/product/zamdir/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -288,38 +318,8 @@
         "comments_text": "1",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "20714"
-    },
-    {
-      "source": "Product Radar",
-      "record_type": "product_listing",
-      "title": "Фотомастерская ФОТОЦВЕТ",
-      "source_url": "https://productradar.ru/product/fotomasterskaya-fotoczvet/",
-      "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
-      "published_at": null,
-      "period": "2026-12-07/2026-12-13",
-      "product_url": null,
-      "description": "ИИ-сервис для реставрации, обработки фотографий и автоматического создания печатных фотокниг",
-      "categories": [
-        "💰Рассматриваю финансирование",
-        "🤝Ищу партнерства и коллабы",
-        "🔥Хочу максимальную прожарку",
-        "Нейросети для картинок",
-        "Графические и видео-редакторы"
-      ],
-      "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 16,
-      "comments_count": 0,
-      "evidence": {
-        "title": "Фотомастерская ФОТОЦВЕТ",
-        "data_votes": "16",
-        "comments_text": "0",
-        "period_datetime": "2026-12-07/2026-12-13"
-      },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
-      "source_id": "20834"
     },
     {
       "source": "Product Radar",
@@ -327,7 +327,7 @@
       "title": "E-COM PLATFORM",
       "source_url": "https://productradar.ru/product/e-com-platform/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-09T06:15:37.699501+00:00",
+      "fetched_at": "2026-12-09T20:44:18.683063+00:00",
       "published_at": null,
       "period": "2026-12-07/2026-12-13",
       "product_url": null,
@@ -346,7 +346,7 @@
         "comments_text": "0",
         "period_datetime": "2026-12-07/2026-12-13"
       },
-      "response_sha256": "1cb77ab6b67cf938cd1809861fe36e11be6d2cf27e742e791592b763779760fc",
+      "response_sha256": "90fc3499303b7b3a90effba46c267c7936dad338ba4caa57ee1eb0684aaaa33b",
       "source_id": "16808"
     },
     {
@@ -355,7 +355,7 @@
       "title": "Планировщик, запоминающий договоренности, ИИ‑агент для отдела продаж и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-09T06:15:39.748266+00:00",
+      "fetched_at": "2026-12-09T20:44:21.470630+00:00",
       "published_at": "2026-12-08T05:46:18+00:00",
       "period": null,
       "product_url": null,
@@ -379,7 +379,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 08 Dec 2026 05:46:18 GMT"
       },
-      "response_sha256": "b4e1e273b4dc09634aeaeb549822baa62764c822940b5efb28d807ccff73898c",
+      "response_sha256": "fe5967ec6fc2fb199f45bc36f4c6bc980394ea3479302a894587b94f333b2666",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1117028/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -389,7 +389,7 @@
       "title": "Контроль диабета вашего питомца, все инструменты для репетиторов в одном месте и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-09T06:15:39.748266+00:00",
+      "fetched_at": "2026-12-09T20:44:21.470630+00:00",
       "published_at": "2026-12-01T05:45:50+00:00",
       "period": null,
       "product_url": null,
@@ -413,7 +413,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 01 Dec 2026 05:45:50 GMT"
       },
-      "response_sha256": "b4e1e273b4dc09634aeaeb549822baa62764c822940b5efb28d807ccff73898c",
+      "response_sha256": "fe5967ec6fc2fb199f45bc36f4c6bc980394ea3479302a894587b94f333b2666",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114184/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -423,7 +423,7 @@
       "title": "10 перспективных российских стартапов — октябрь 2026 года",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-09T06:15:39.748266+00:00",
+      "fetched_at": "2026-12-09T20:44:21.470630+00:00",
       "published_at": "2026-11-30T11:59:22+00:00",
       "period": null,
       "product_url": null,
@@ -446,7 +446,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Mon, 30 Nov 2026 11:59:22 GMT"
       },
-      "response_sha256": "b4e1e273b4dc09634aeaeb549822baa62764c822940b5efb28d807ccff73898c",
+      "response_sha256": "fe5967ec6fc2fb199f45bc36f4c6bc980394ea3479302a894587b94f333b2666",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114044/",
       "author": "tw0face (Product Radar)"
     },
@@ -456,7 +456,7 @@
       "title": "Считаем калории вместе с друзьями, создаем рилсы и видеотуры из ссылки на Циан или Авито и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1111462/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-09T06:15:39.748266+00:00",
+      "fetched_at": "2026-12-09T20:44:21.470630+00:00",
       "published_at": "2026-11-24T05:45:41+00:00",
       "period": null,
       "product_url": null,
@@ -480,7 +480,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1111462/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 24 Nov 2026 05:45:41 GMT"
       },
-      "response_sha256": "b4e1e273b4dc09634aeaeb549822baa62764c822940b5efb28d807ccff73898c",
+      "response_sha256": "fe5967ec6fc2fb199f45bc36f4c6bc980394ea3479302a894587b94f333b2666",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1111462/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -490,7 +490,7 @@
       "title": "Снова на Радаре: 16 подросших стартапов к трёхлетию площадки",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1108510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-09T06:15:39.748266+00:00",
+      "fetched_at": "2026-12-09T20:44:21.470630+00:00",
       "published_at": "2026-11-17T05:46:17+00:00",
       "period": null,
       "product_url": null,
@@ -514,35 +514,61 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1108510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 17 Nov 2026 05:46:17 GMT"
       },
-      "response_sha256": "b4e1e273b4dc09634aeaeb549822baa62764c822940b5efb28d807ccff73898c",
+      "response_sha256": "fe5967ec6fc2fb199f45bc36f4c6bc980394ea3479302a894587b94f333b2666",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1108510/",
       "author": "Artur_pro_333 (Product Radar)"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope",
-      "source_url": "https://news.ycombinator.com/item?id=50818928",
+      "title": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+      "source_url": "https://news.ycombinator.com/item?id=50826505",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:40.085112+00:00",
-      "published_at": "2026-12-09T05:53:19+00:00",
+      "fetched_at": "2026-12-09T20:44:21.947790+00:00",
+      "published_at": "2026-12-09T18:28:11+00:00",
       "period": null,
-      "product_url": "https://myromanpixel.com/",
+      "product_url": "https://github.com/second-moment-ai/shmem",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 5,
+      "comments_count": 0,
+      "evidence": {
+        "id": 50826505,
+        "title": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+        "time": 1796840891,
+        "url": "https://github.com/second-moment-ai/shmem",
+        "score": 5,
+        "descendants": 0
+      },
+      "response_sha256": "2973680445651212298f0e91775022ec3860481a94674bd367f0a978ed572101",
+      "source_id": "50826505"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Dive – dive underwater through a museum of Islamic history",
+      "source_url": "https://news.ycombinator.com/item?id=50826441",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-09T20:44:22.203883+00:00",
+      "published_at": "2026-12-09T18:24:41+00:00",
+      "period": null,
+      "product_url": "https://dive.islam.museum",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
       "metric_value": 3,
       "comments_count": 0,
       "evidence": {
-        "id": 50818928,
-        "title": "Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope",
-        "time": 1796795599,
-        "url": "https://myromanpixel.com/",
+        "id": 50826441,
+        "title": "Show HN: Dive – dive underwater through a museum of Islamic history",
+        "time": 1796840681,
+        "url": "https://dive.islam.museum",
         "score": 3,
         "descendants": 0
       },
-      "response_sha256": "8ddf5f3c7cff79623dd9712ca802e1ff8ab5811d90ea58a1e142500ee9afde79",
-      "source_id": "50818928"
+      "response_sha256": "e25707ef082d8b359bb6f30ba6b8be96d4437b0bbaf07aaa2b609bbfae8906f1",
+      "source_id": "50826441"
     },
     {
       "source": "Show HN",
@@ -550,51 +576,51 @@
       "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "source_url": "https://news.ycombinator.com/item?id=50807506",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:40.319230+00:00",
+      "fetched_at": "2026-12-09T20:44:22.467718+00:00",
       "published_at": "2026-12-08T12:47:49+00:00",
       "period": null,
       "product_url": "https://superspl.at/scene/5a0f9818",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 172,
-      "comments_count": 30,
+      "metric_value": 191,
+      "comments_count": 33,
       "evidence": {
         "id": 50807506,
         "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
         "time": 1796734069,
         "url": "https://superspl.at/scene/5a0f9818",
-        "score": 172,
-        "descendants": 30
+        "score": 191,
+        "descendants": 33
       },
-      "response_sha256": "df841499b827bb729afe42a6e858b24a2fb860fea309fc832f87bd3710cc949b",
+      "response_sha256": "dd7086ca10d6f0edbddbde3b522550ae95cc66d62f18091023ec7f5744fdeaed",
       "source_id": "50807506"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
-      "source_url": "https://news.ycombinator.com/item?id=50779728",
+      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+      "source_url": "https://news.ycombinator.com/item?id=50825231",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:40.574595+00:00",
-      "published_at": "2026-12-06T00:54:13+00:00",
+      "fetched_at": "2026-12-09T20:44:22.734621+00:00",
+      "published_at": "2026-12-09T17:00:32+00:00",
       "period": null,
-      "product_url": null,
+      "product_url": "https://techgenerous.com",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 23,
-      "comments_count": 7,
+      "metric_value": 4,
+      "comments_count": 2,
       "evidence": {
-        "id": 50779728,
-        "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
-        "time": 1796518453,
-        "url": null,
-        "score": 23,
-        "descendants": 7
+        "id": 50825231,
+        "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+        "time": 1796835632,
+        "url": "https://techgenerous.com",
+        "score": 4,
+        "descendants": 2
       },
-      "response_sha256": "97daa74055c60ca93a6f4c95e2222e07c73b65c4729a0777dd876abe72cbc293",
-      "source_id": "50779728"
+      "response_sha256": "c12d5392465ad17489700249dbdd9bd59d43de00b6b3bb57ca49d81a28ffdb38",
+      "source_id": "50825231"
     },
     {
       "source": "Show HN",
@@ -602,103 +628,25 @@
       "title": "Show HN: FiiO Snowsky Disc player custom firmware",
       "source_url": "https://news.ycombinator.com/item?id=50777569",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:40.803288+00:00",
+      "fetched_at": "2026-12-09T20:44:22.999206+00:00",
       "published_at": "2026-12-05T20:37:56+00:00",
       "period": null,
       "product_url": "https://github.com/olegantonyan/discfw",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 46,
-      "comments_count": 20,
+      "metric_value": 58,
+      "comments_count": 27,
       "evidence": {
         "id": 50777569,
         "title": "Show HN: FiiO Snowsky Disc player custom firmware",
         "time": 1796503076,
         "url": "https://github.com/olegantonyan/discfw",
-        "score": 46,
-        "descendants": 20
+        "score": 58,
+        "descendants": 27
       },
-      "response_sha256": "1f304af42e661ae490a99a4612bc3e5e976db0b60204cb598dc8ab8b031dc12d",
+      "response_sha256": "71bf4af5d003fbabb31ccfe9d39707718af86386f1b4b324f799a181140e165a",
       "source_id": "50777569"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
-      "source_url": "https://news.ycombinator.com/item?id=50818566",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:41.035116+00:00",
-      "published_at": "2026-12-09T04:54:12+00:00",
-      "period": null,
-      "product_url": "https://comemor.tech/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 2,
-      "comments_count": 0,
-      "evidence": {
-        "id": 50818566,
-        "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
-        "time": 1796792052,
-        "url": "https://comemor.tech/",
-        "score": 2,
-        "descendants": 0
-      },
-      "response_sha256": "9240d82914bad74e1fa1d2e713a23a3955e8c99efc5c8e4aa35129e6ddc0f8dc",
-      "source_id": "50818566"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "source_url": "https://news.ycombinator.com/item?id=50807502",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:41.257909+00:00",
-      "published_at": "2026-12-08T12:47:36+00:00",
-      "period": null,
-      "product_url": "https://github.com/riseandignite/minimail",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 38,
-      "comments_count": 21,
-      "evidence": {
-        "id": 50807502,
-        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-        "time": 1796734056,
-        "url": "https://github.com/riseandignite/minimail",
-        "score": 38,
-        "descendants": 21
-      },
-      "response_sha256": "658ccdca0dab526d10acd6bae7f22c55ade62df1915d8641f22a2d9675040a86",
-      "source_id": "50807502"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "source_url": "https://news.ycombinator.com/item?id=50729254",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:41.485582+00:00",
-      "published_at": "2026-12-02T14:11:38+00:00",
-      "period": null,
-      "product_url": "https://shahidhussain.com/projects/platen-reader/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 48,
-      "comments_count": 29,
-      "evidence": {
-        "id": 50729254,
-        "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-        "time": 1796220698,
-        "url": "https://shahidhussain.com/projects/platen-reader/",
-        "score": 48,
-        "descendants": 29
-      },
-      "response_sha256": "9e002751c00f37c25afcb1afcfa82f2a42fe8ad5660a35d455c7773536f4b890",
-      "source_id": "50729254"
     },
     {
       "source": "Show HN",
@@ -706,77 +654,129 @@
       "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
       "source_url": "https://news.ycombinator.com/item?id=50782864",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:41.714021+00:00",
+      "fetched_at": "2026-12-09T20:44:23.271960+00:00",
       "published_at": "2026-12-06T11:01:42+00:00",
       "period": null,
       "product_url": null,
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 89,
-      "comments_count": 29,
+      "metric_value": 98,
+      "comments_count": 33,
       "evidence": {
         "id": 50782864,
         "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
         "time": 1796554902,
         "url": null,
-        "score": 89,
-        "descendants": 29
+        "score": 98,
+        "descendants": 33
       },
-      "response_sha256": "1a10ef6e517520903c5fb71d9e82722cabd3585eebd8726e2eff94d444a73f0d",
+      "response_sha256": "6f19f67167b5f335810486a1b1ab1e384f7e7fa7c0549dd81f491e19c0cdf328",
       "source_id": "50782864"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Shiv Proxy-Zero latency rust file, token bloat X-ray and SHA-256 Hash",
-      "source_url": "https://news.ycombinator.com/item?id=50818149",
+      "title": "Show HN: Android running on an iPod Nano 7th gen",
+      "source_url": "https://news.ycombinator.com/item?id=50824440",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:41.973897+00:00",
-      "published_at": "2026-12-09T03:47:19+00:00",
+      "fetched_at": "2026-12-09T20:44:23.529368+00:00",
+      "published_at": "2026-12-09T16:13:46+00:00",
       "period": null,
-      "product_url": "https://github.com/Muthu324/shiv-cli",
+      "product_url": "https://github.com/Shimku/OSoniPodNano",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
       "metric_value": 3,
       "comments_count": 1,
       "evidence": {
-        "id": 50818149,
-        "title": "Show HN: Shiv Proxy-Zero latency rust file, token bloat X-ray and SHA-256 Hash",
-        "time": 1796788039,
-        "url": "https://github.com/Muthu324/shiv-cli",
+        "id": 50824440,
+        "title": "Show HN: Android running on an iPod Nano 7th gen",
+        "time": 1796832826,
+        "url": "https://github.com/Shimku/OSoniPodNano",
         "score": 3,
         "descendants": 1
       },
-      "response_sha256": "81fc563c131419b8037065deeb0358d7acda9c06d37a04c30e147e05afb1784e",
-      "source_id": "50818149"
+      "response_sha256": "0d51012aecb8dcbd630292dec9b058a41d70de2d6204f972cfd660f5938406a8",
+      "source_id": "50824440"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",
-      "source_url": "https://news.ycombinator.com/item?id=50816693",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "source_url": "https://news.ycombinator.com/item?id=50807502",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-09T06:15:42.220559+00:00",
-      "published_at": "2026-12-09T00:20:03+00:00",
+      "fetched_at": "2026-12-09T20:44:23.793391+00:00",
+      "published_at": "2026-12-08T12:47:36+00:00",
       "period": null,
-      "product_url": "https://cloud.hemmingway.io/",
+      "product_url": "https://github.com/riseandignite/minimail",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 8,
-      "comments_count": 1,
+      "metric_value": 50,
+      "comments_count": 29,
       "evidence": {
-        "id": 50816693,
-        "title": "Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",
-        "time": 1796775603,
-        "url": "https://cloud.hemmingway.io/",
-        "score": 8,
-        "descendants": 1
+        "id": 50807502,
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "time": 1796734056,
+        "url": "https://github.com/riseandignite/minimail",
+        "score": 50,
+        "descendants": 29
       },
-      "response_sha256": "c206cba35b443e470a4a1a5b0a3a361855e682b32f0d827c06fc0fdb212d6b83",
-      "source_id": "50816693"
+      "response_sha256": "11829404f16b7d18077b8a288f92e44567781e1e44a2bb07b6d6e0789a22168a",
+      "source_id": "50807502"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: TabUI – Embeddable guitar tablature renderer and editor",
+      "source_url": "https://news.ycombinator.com/item?id=50823745",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-09T20:44:24.053876+00:00",
+      "published_at": "2026-12-09T15:26:10+00:00",
+      "period": null,
+      "product_url": "https://nik-idc.github.io/tabui/demo",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 4,
+      "comments_count": 2,
+      "evidence": {
+        "id": 50823745,
+        "title": "Show HN: TabUI – Embeddable guitar tablature renderer and editor",
+        "time": 1796829970,
+        "url": "https://nik-idc.github.io/tabui/demo",
+        "score": 4,
+        "descendants": 2
+      },
+      "response_sha256": "a6fac7e1317b99ba47af7265dc6eab5172ee2de503ab7a43bda237ae0bd99c9a",
+      "source_id": "50823745"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "source_url": "https://news.ycombinator.com/item?id=50729254",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-09T20:44:24.307181+00:00",
+      "published_at": "2026-12-02T14:11:38+00:00",
+      "period": null,
+      "product_url": "https://shahidhussain.com/projects/platen-reader/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 50,
+      "comments_count": 33,
+      "evidence": {
+        "id": 50729254,
+        "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+        "time": 1796220698,
+        "url": "https://shahidhussain.com/projects/platen-reader/",
+        "score": 50,
+        "descendants": 33
+      },
+      "response_sha256": "8dec368f848948ac56ee8ab2f6554ca33a2a87dc6d362676775b1e73f19d4b0f",
+      "source_id": "50729254"
     }
   ],
   "limitations": [
