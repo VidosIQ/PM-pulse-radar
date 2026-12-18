@@ -1,6 +1,6 @@
 {
-  "run_id": "20261217T125356Z",
-  "completed_at": "2026-12-17T12:53:56.578460+00:00",
+  "run_id": "20261218T061552Z",
+  "completed_at": "2026-12-18T06:15:52.233591+00:00",
   "is_trial": false,
   "parser_version": "github-1.0",
   "sources": [
@@ -13,11 +13,11 @@
         "url": "https://productradar.ru/",
         "final_url": "https://productradar.ru/",
         "status": 200,
-        "fetched_at": "2026-12-17T12:53:51.214049+00:00",
-        "sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730"
+        "fetched_at": "2026-12-18T06:15:46.581976+00:00",
+        "sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1"
       },
-      "data_fetched_at": "2026-12-17T12:53:51.214049+00:00",
-      "attempted_at": "2026-12-17T12:53:51.229339+00:00"
+      "data_fetched_at": "2026-12-18T06:15:46.581976+00:00",
+      "attempted_at": "2026-12-18T06:15:46.591252+00:00"
     },
     {
       "source": "Habr / Product Radar",
@@ -28,18 +28,18 @@
         "url": "https://habr.com/ru/companies/productradar/articles/",
         "final_url": "https://habr.com/ru/companies/productradar/articles/",
         "status": 200,
-        "fetched_at": "2026-12-17T12:53:52.567220+00:00",
-        "sha256": "4003182cd8bae78fe300237336a8240e93091f752cf401bc1b33de88065adfde"
+        "fetched_at": "2026-12-18T06:15:47.886154+00:00",
+        "sha256": "6f71a7e582f4bc09d2e70d537c7f665241ce6e53913e93ac538875c31c6798b2"
       },
       "metadata": {
         "url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "final_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "status": 200,
-        "fetched_at": "2026-12-17T12:53:53.935641+00:00",
-        "sha256": "ea5e9d0d03db4a0c29738cdd0e30bdea80a1627ef95367642e95588fcb756faa"
+        "fetched_at": "2026-12-18T06:15:48.959558+00:00",
+        "sha256": "b0bbf8f14d31c3fd216a97ac4ca10c2d19630d834c62fc23a8cb06e2e4993ccc"
       },
-      "data_fetched_at": "2026-12-17T12:53:53.935641+00:00",
-      "attempted_at": "2026-12-17T12:53:53.938201+00:00"
+      "data_fetched_at": "2026-12-18T06:15:48.959558+00:00",
+      "attempted_at": "2026-12-18T06:15:48.961368+00:00"
     },
     {
       "source": "Show HN",
@@ -50,11 +50,11 @@
         "url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "final_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "status": 200,
-        "fetched_at": "2026-12-17T12:53:54.079552+00:00",
-        "sha256": "a51f34ff8777d27351b5a357db0f7997fcf36b5a3be584bf9abc8b3802cc98bb"
+        "fetched_at": "2026-12-18T06:15:49.111674+00:00",
+        "sha256": "8bc5293847d809fc956672a85ab8b37de4dde3062d482163fdf935f1d80178e0"
       },
-      "data_fetched_at": "2026-12-17T12:53:56.578168+00:00",
-      "attempted_at": "2026-12-17T12:53:56.578428+00:00"
+      "data_fetched_at": "2026-12-18T06:15:52.233323+00:00",
+      "attempted_at": "2026-12-18T06:15:52.233571+00:00"
     }
   ],
   "records": [
@@ -64,7 +64,7 @@
       "title": "Сервис «К Собесу!»",
       "source_url": "https://productradar.ru/product/servis-k-sobesu/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
@@ -78,15 +78,15 @@
         "💰Рассматриваю финансирование"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 159,
-      "comments_count": 24,
+      "metric_value": 163,
+      "comments_count": 26,
       "evidence": {
         "title": "Сервис «К Собесу!»",
-        "data_votes": "159",
-        "comments_text": "24",
+        "data_votes": "163",
+        "comments_text": "26",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "20945"
     },
     {
@@ -95,7 +95,7 @@
       "title": "Мемуария",
       "source_url": "https://productradar.ru/product/memuariya/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
@@ -107,14 +107,14 @@
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 92,
-      "comments_count": 27,
+      "comments_count": 28,
       "evidence": {
         "title": "Мемуария",
         "data_votes": "92",
-        "comments_text": "27",
+        "comments_text": "28",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "20321"
     },
     {
@@ -123,26 +123,26 @@
       "title": "Кадастровый анализ",
       "source_url": "https://productradar.ru/product/kadastrovyj-analiz/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
       "description": "Загрузите KMZ трассы или участка — получите Excel-реестр пересечений с участками, ЗОУИТ и лесом",
       "categories": [
-        "Услуги",
+        "🤝Ищу партнерства и коллабы",
         "🔥Хочу максимальную прожарку",
-        "🤝Ищу партнерства и коллабы"
+        "Услуги"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 66,
-      "comments_count": 6,
+      "metric_value": 67,
+      "comments_count": 7,
       "evidence": {
         "title": "Кадастровый анализ",
-        "data_votes": "66",
-        "comments_text": "6",
+        "data_votes": "67",
+        "comments_text": "7",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "18472"
     },
     {
@@ -151,7 +151,7 @@
       "title": "Чатограмма",
       "source_url": "https://productradar.ru/product/chatogramma/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
@@ -164,14 +164,14 @@
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 44,
-      "comments_count": 15,
+      "comments_count": 17,
       "evidence": {
         "title": "Чатограмма",
         "data_votes": "44",
-        "comments_text": "15",
+        "comments_text": "17",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "18562"
     },
     {
@@ -180,7 +180,7 @@
       "title": "Аитерус",
       "source_url": "https://productradar.ru/product/aiterus/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
@@ -193,14 +193,14 @@
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 34,
-      "comments_count": 2,
+      "comments_count": 5,
       "evidence": {
         "title": "Аитерус",
         "data_votes": "34",
-        "comments_text": "2",
+        "comments_text": "5",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "20418"
     },
     {
@@ -209,7 +209,7 @@
       "title": "Сметрикс",
       "source_url": "https://productradar.ru/product/smetriks/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
@@ -222,14 +222,14 @@
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 33,
-      "comments_count": 3,
+      "comments_count": 4,
       "evidence": {
         "title": "Сметрикс",
         "data_votes": "33",
-        "comments_text": "3",
+        "comments_text": "4",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "21207"
     },
     {
@@ -238,27 +238,27 @@
       "title": "No Copy — Защита контента",
       "source_url": "https://productradar.ru/product/no-copy-zashhita-kontenta/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
       "description": "No Copy — всё в одном кабинете: ИИ-скрытый водяной знак, ИИ-поиск копий, свидетельство и жалобы",
       "categories": [
+        "🤝Ищу партнерства и коллабы",
         "Нейросети для аудио и видео",
         "Нейросети для маркетинга и продаж",
-        "Юридические сервисы",
-        "🤝Ищу партнерства и коллабы"
+        "Юридические сервисы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 33,
-      "comments_count": 7,
+      "comments_count": 9,
       "evidence": {
         "title": "No Copy — Защита контента",
         "data_votes": "33",
-        "comments_text": "7",
+        "comments_text": "9",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "19944"
     },
     {
@@ -267,27 +267,55 @@
       "title": "minimo (video)",
       "source_url": "https://productradar.ru/product/minimo-video/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
       "description": "Бесплатный компрессор видео. Сжимает ролики прямо на телефоне — без аккаунта, облака и подписки",
       "categories": [
+        "🔥Хочу максимальную прожарку",
         "Open Source проекты",
-        "Графические и видео-редакторы",
-        "🔥Хочу максимальную прожарку"
+        "Графические и видео-редакторы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 32,
-      "comments_count": 7,
+      "comments_count": 9,
       "evidence": {
         "title": "minimo (video)",
         "data_votes": "32",
-        "comments_text": "7",
+        "comments_text": "9",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "19566"
+    },
+    {
+      "source": "Product Radar",
+      "record_type": "product_listing",
+      "title": "Skirbo.",
+      "source_url": "https://productradar.ru/product/skirbo/",
+      "collection_url": "https://productradar.ru/",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
+      "published_at": null,
+      "period": "2026-12-14/2026-12-20",
+      "product_url": null,
+      "description": "Склад и клиенты в одной системе. Сборка FBS для WB и Ozon, CRM и счета для фулфилмента.",
+      "categories": [
+        "CRM",
+        "Логистика",
+        "🤝Ищу партнерства и коллабы"
+      ],
+      "metric_name": "Product Radar votes (data-votes)",
+      "metric_value": 32,
+      "comments_count": 2,
+      "evidence": {
+        "title": "Skirbo.",
+        "data_votes": "32",
+        "comments_text": "2",
+        "period_datetime": "2026-12-14/2026-12-20"
+      },
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
+      "source_id": "19933"
     },
     {
       "source": "Product Radar",
@@ -295,7 +323,7 @@
       "title": "Formella",
       "source_url": "https://productradar.ru/product/formella/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
+      "fetched_at": "2026-12-18T06:15:46.581976+00:00",
       "published_at": null,
       "period": "2026-12-14/2026-12-20",
       "product_url": null,
@@ -308,43 +336,15 @@
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 31,
-      "comments_count": 4,
+      "comments_count": 5,
       "evidence": {
         "title": "Formella",
         "data_votes": "31",
-        "comments_text": "4",
+        "comments_text": "5",
         "period_datetime": "2026-12-14/2026-12-20"
       },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
+      "response_sha256": "a958318718f1790a9efc27698b598946db18aa28af2b36e1b3bbb2b580379db1",
       "source_id": "20410"
-    },
-    {
-      "source": "Product Radar",
-      "record_type": "product_listing",
-      "title": "Skirbo.",
-      "source_url": "https://productradar.ru/product/skirbo/",
-      "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-17T12:53:51.214049+00:00",
-      "published_at": null,
-      "period": "2026-12-14/2026-12-20",
-      "product_url": null,
-      "description": "Склад и клиенты в одной системе. Сборка FBS для WB и Ozon, CRM и счета для фулфилмента.",
-      "categories": [
-        "CRM",
-        "Логистика",
-        "🤝Ищу партнерства и коллабы"
-      ],
-      "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 30,
-      "comments_count": 1,
-      "evidence": {
-        "title": "Skirbo.",
-        "data_votes": "30",
-        "comments_text": "1",
-        "period_datetime": "2026-12-14/2026-12-20"
-      },
-      "response_sha256": "5a6c6a0cca32b8658a548cf2993548e1952d5d909b5d7779ae5453a0d43a6730",
-      "source_id": "19933"
     },
     {
       "source": "Habr / Product Radar",
@@ -352,7 +352,7 @@
       "title": "Защита контента от пиратов, адаптация резюме под ATS-фильтры и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1120098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-17T12:53:53.935641+00:00",
+      "fetched_at": "2026-12-18T06:15:48.959558+00:00",
       "published_at": "2026-12-15T05:46:00+00:00",
       "period": null,
       "product_url": null,
@@ -376,7 +376,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1120098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 15 Dec 2026 05:46:00 GMT"
       },
-      "response_sha256": "ea5e9d0d03db4a0c29738cdd0e30bdea80a1627ef95367642e95588fcb756faa",
+      "response_sha256": "b0bbf8f14d31c3fd216a97ac4ca10c2d19630d834c62fc23a8cb06e2e4993ccc",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1120098/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -386,7 +386,7 @@
       "title": "Планировщик, запоминающий договоренности, ИИ‑агент для отдела продаж и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-17T12:53:53.935641+00:00",
+      "fetched_at": "2026-12-18T06:15:48.959558+00:00",
       "published_at": "2026-12-08T05:46:18+00:00",
       "period": null,
       "product_url": null,
@@ -410,7 +410,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 08 Dec 2026 05:46:18 GMT"
       },
-      "response_sha256": "ea5e9d0d03db4a0c29738cdd0e30bdea80a1627ef95367642e95588fcb756faa",
+      "response_sha256": "b0bbf8f14d31c3fd216a97ac4ca10c2d19630d834c62fc23a8cb06e2e4993ccc",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1117028/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -420,7 +420,7 @@
       "title": "Контроль диабета вашего питомца, все инструменты для репетиторов в одном месте и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-17T12:53:53.935641+00:00",
+      "fetched_at": "2026-12-18T06:15:48.959558+00:00",
       "published_at": "2026-12-01T05:45:50+00:00",
       "period": null,
       "product_url": null,
@@ -444,7 +444,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 01 Dec 2026 05:45:50 GMT"
       },
-      "response_sha256": "ea5e9d0d03db4a0c29738cdd0e30bdea80a1627ef95367642e95588fcb756faa",
+      "response_sha256": "b0bbf8f14d31c3fd216a97ac4ca10c2d19630d834c62fc23a8cb06e2e4993ccc",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114184/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -454,7 +454,7 @@
       "title": "10 перспективных российских стартапов — октябрь 2026 года",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-17T12:53:53.935641+00:00",
+      "fetched_at": "2026-12-18T06:15:48.959558+00:00",
       "published_at": "2026-11-30T11:59:22+00:00",
       "period": null,
       "product_url": null,
@@ -477,7 +477,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Mon, 30 Nov 2026 11:59:22 GMT"
       },
-      "response_sha256": "ea5e9d0d03db4a0c29738cdd0e30bdea80a1627ef95367642e95588fcb756faa",
+      "response_sha256": "b0bbf8f14d31c3fd216a97ac4ca10c2d19630d834c62fc23a8cb06e2e4993ccc",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114044/",
       "author": "tw0face (Product Radar)"
     },
@@ -487,7 +487,7 @@
       "title": "Считаем калории вместе с друзьями, создаем рилсы и видеотуры из ссылки на Циан или Авито и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1111462/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-17T12:53:53.935641+00:00",
+      "fetched_at": "2026-12-18T06:15:48.959558+00:00",
       "published_at": "2026-11-24T05:45:41+00:00",
       "period": null,
       "product_url": null,
@@ -511,269 +511,269 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1111462/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 24 Nov 2026 05:45:41 GMT"
       },
-      "response_sha256": "ea5e9d0d03db4a0c29738cdd0e30bdea80a1627ef95367642e95588fcb756faa",
+      "response_sha256": "b0bbf8f14d31c3fd216a97ac4ca10c2d19630d834c62fc23a8cb06e2e4993ccc",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1111462/",
       "author": "Artur_pro_333 (Product Radar)"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "source_url": "https://news.ycombinator.com/item?id=50927560",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "source_url": "https://news.ycombinator.com/item?id=50944081",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:54.324107+00:00",
-      "published_at": "2026-12-16T23:02:25+00:00",
+      "fetched_at": "2026-12-18T06:15:49.379864+00:00",
+      "published_at": "2026-12-17T22:46:15+00:00",
       "period": null,
-      "product_url": "https://wisdomtable.ai/",
+      "product_url": "https://github.com/FedNazar/KittenRed",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 346,
-      "comments_count": 91,
+      "metric_value": 65,
+      "comments_count": 17,
       "evidence": {
-        "id": 50927560,
-        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-        "time": 1797462145,
-        "url": "https://wisdomtable.ai/",
-        "score": 346,
-        "descendants": 91
+        "id": 50944081,
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "time": 1797547575,
+        "url": "https://github.com/FedNazar/KittenRed",
+        "score": 65,
+        "descendants": 17
       },
-      "response_sha256": "571c9281b0f8c87388f26902dd4438cc0262401b6c7cac0bad2c3c201cf352f0",
-      "source_id": "50927560"
+      "response_sha256": "19b080415fa2f7b02efa7bfbc94e07da26ba225bdb8c2f4bd71f60df3a3aee8d",
+      "source_id": "50944081"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
-      "source_url": "https://news.ycombinator.com/item?id=50934382",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "source_url": "https://news.ycombinator.com/item?id=50941287",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:54.567751+00:00",
-      "published_at": "2026-12-17T11:48:51+00:00",
+      "fetched_at": "2026-12-18T06:15:49.663958+00:00",
+      "published_at": "2026-12-17T19:35:30+00:00",
       "period": null,
-      "product_url": "https://github.com/hanoixan/termpaper",
+      "product_url": "https://whiteboard.build/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 47,
+      "comments_count": 19,
+      "evidence": {
+        "id": 50941287,
+        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "time": 1797536130,
+        "url": "https://whiteboard.build/",
+        "score": 47,
+        "descendants": 19
+      },
+      "response_sha256": "82b80e88f784ad7b640b78cde6e46d682f1685af680b9143058bf005b32e8620",
+      "source_id": "50941287"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "source_url": "https://news.ycombinator.com/item?id=50943885",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:50.318301+00:00",
+      "published_at": "2026-12-17T22:30:17+00:00",
+      "period": null,
+      "product_url": "https://lukstei.com/dsh-plugins/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 57,
+      "comments_count": 7,
+      "evidence": {
+        "id": 50943885,
+        "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+        "time": 1797546617,
+        "url": "https://lukstei.com/dsh-plugins/",
+        "score": 57,
+        "descendants": 7
+      },
+      "response_sha256": "5251fb8614c2359f7f29f92592cfd140d741fdc1056b2536c499212c7335cfd9",
+      "source_id": "50943885"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "source_url": "https://news.ycombinator.com/item?id=50936289",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:50.613092+00:00",
+      "published_at": "2026-12-17T14:31:16+00:00",
+      "period": null,
+      "product_url": "https://openii.gs/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 54,
+      "comments_count": 16,
+      "evidence": {
+        "id": 50936289,
+        "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+        "time": 1797517876,
+        "url": "https://openii.gs/",
+        "score": 54,
+        "descendants": 16
+      },
+      "response_sha256": "e88316ace686866ec098b26147998bc7ef66b6b5f6f1a8b9eee2c365fa35c8c7",
+      "source_id": "50936289"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: FusionAuth Experimental Agent Sandbox",
+      "source_url": "https://news.ycombinator.com/item?id=50946743",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:50.888917+00:00",
+      "published_at": "2026-12-18T03:51:11+00:00",
+      "period": null,
+      "product_url": "https://free-tier-control-plane-production.up.railway.app/",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
       "metric_value": 4,
       "comments_count": 0,
       "evidence": {
-        "id": 50934382,
-        "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
-        "time": 1797508131,
-        "url": "https://github.com/hanoixan/termpaper",
+        "id": 50946743,
+        "title": "Show HN: FusionAuth Experimental Agent Sandbox",
+        "time": 1797565871,
+        "url": "https://free-tier-control-plane-production.up.railway.app/",
         "score": 4,
         "descendants": 0
       },
-      "response_sha256": "abf65f0c4850841b002d8bb157c40e6e77211090d16e1b27c0fc8849bb1b6cb7",
-      "source_id": "50934382"
+      "response_sha256": "f12c7b059fe94ec5d7c10c3feefe72b884548c21e4c00281740ea6b4e70ff87e",
+      "source_id": "50946743"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI",
-      "source_url": "https://news.ycombinator.com/item?id=50933884",
+      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+      "source_url": "https://news.ycombinator.com/item?id=50947108",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:54.813634+00:00",
-      "published_at": "2026-12-17T10:51:28+00:00",
+      "fetched_at": "2026-12-18T06:15:51.158616+00:00",
+      "published_at": "2026-12-18T04:48:50+00:00",
       "period": null,
-      "product_url": "https://github.com/inoion/Stream-Next-Fest",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 4,
-      "comments_count": 1,
-      "evidence": {
-        "id": 50933884,
-        "title": "Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI",
-        "time": 1797504688,
-        "url": "https://github.com/inoion/Stream-Next-Fest",
-        "score": 4,
-        "descendants": 1
-      },
-      "response_sha256": "e52c44caae083475c2dec48c86540b47bf2566b8179ca6765d4a7649e8a2ecd8",
-      "source_id": "50933884"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Math 3.0 – Math textbooks with Lean",
-      "source_url": "https://news.ycombinator.com/item?id=50932503",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:55.063802+00:00",
-      "published_at": "2026-12-17T08:01:56+00:00",
-      "period": null,
-      "product_url": "https://math3.tamnd.com/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 13,
-      "comments_count": 3,
-      "evidence": {
-        "id": 50932503,
-        "title": "Show HN: Math 3.0 – Math textbooks with Lean",
-        "time": 1797494516,
-        "url": "https://math3.tamnd.com/",
-        "score": 13,
-        "descendants": 3
-      },
-      "response_sha256": "d6262c220809666498bf7656e3cf0e5dad39b690e17c730d5dc1a511aa1a10d8",
-      "source_id": "50932503"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: A relief map you can pour water on",
-      "source_url": "https://news.ycombinator.com/item?id=50924255",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:55.327984+00:00",
-      "published_at": "2026-12-16T19:01:09+00:00",
-      "period": null,
-      "product_url": "https://tactile.earth/cloudburst/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 87,
-      "comments_count": 13,
-      "evidence": {
-        "id": 50924255,
-        "title": "Show HN: A relief map you can pour water on",
-        "time": 1797447669,
-        "url": "https://tactile.earth/cloudburst/",
-        "score": 87,
-        "descendants": 13
-      },
-      "response_sha256": "1f050412147444657c2238ffec21adffcb70042d0dd90e786864b1dcef0ca39f",
-      "source_id": "50924255"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "source_url": "https://news.ycombinator.com/item?id=50914988",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:55.570238+00:00",
-      "published_at": "2026-12-16T04:43:43+00:00",
-      "period": null,
-      "product_url": "https://sparkyniner.github.io/undertone/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 122,
-      "comments_count": 33,
-      "evidence": {
-        "id": 50914988,
-        "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-        "time": 1797396223,
-        "url": "https://sparkyniner.github.io/undertone/",
-        "score": 122,
-        "descendants": 33
-      },
-      "response_sha256": "8f067dca3fd404cab1a5455daf3ece9e7d127c01343f74583c57b2b71162cf1f",
-      "source_id": "50914988"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "source_url": "https://news.ycombinator.com/item?id=50905886",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:55.814980+00:00",
-      "published_at": "2026-12-15T15:10:39+00:00",
-      "period": null,
-      "product_url": null,
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 129,
-      "comments_count": 62,
-      "evidence": {
-        "id": 50905886,
-        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-        "time": 1797347439,
-        "url": null,
-        "score": 129,
-        "descendants": 62
-      },
-      "response_sha256": "167768d550fd9cab8553971ac7f7e6f06e94410bf46d084bccd5405b366f7473",
-      "source_id": "50905886"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
-      "source_url": "https://news.ycombinator.com/item?id=50932282",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:56.062132+00:00",
-      "published_at": "2026-12-17T07:36:27+00:00",
-      "period": null,
-      "product_url": "https://kycle.app/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 6,
-      "comments_count": 2,
-      "evidence": {
-        "id": 50932282,
-        "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
-        "time": 1797492987,
-        "url": "https://kycle.app/",
-        "score": 6,
-        "descendants": 2
-      },
-      "response_sha256": "e278318e92ba4c0bad101b998ad0ab7f01eaef3ae620c4c6e69cc704f6223ecb",
-      "source_id": "50932282"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "source_url": "https://news.ycombinator.com/item?id=50906026",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:56.321305+00:00",
-      "published_at": "2026-12-15T15:21:50+00:00",
-      "period": null,
-      "product_url": "https://github.com/cleett/amda",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 199,
-      "comments_count": 59,
-      "evidence": {
-        "id": 50906026,
-        "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-        "time": 1797348110,
-        "url": "https://github.com/cleett/amda",
-        "score": 199,
-        "descendants": 59
-      },
-      "response_sha256": "e87271548f4ff5d6501e1b691b3b2ee55c690c06e040d7b3bbf93eb5934ba2f3",
-      "source_id": "50906026"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: TwinFork",
-      "source_url": "https://news.ycombinator.com/item?id=50931584",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-17T12:53:56.578168+00:00",
-      "published_at": "2026-12-17T06:20:44+00:00",
-      "period": null,
-      "product_url": "https://github.com/uniqueopensource/TwinFork",
+      "product_url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
       "metric_value": 3,
       "comments_count": 0,
       "evidence": {
-        "id": 50931584,
-        "title": "Show HN: TwinFork",
-        "time": 1797488444,
-        "url": "https://github.com/uniqueopensource/TwinFork",
+        "id": 50947108,
+        "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "time": 1797569330,
+        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
         "score": 3,
         "descendants": 0
       },
-      "response_sha256": "51f54ebf5829552d21d207149c2ad32548be9c93113e5d9ffadf21b8a62a449c",
-      "source_id": "50931584"
+      "response_sha256": "52c1ce6a97fcb464a4ddd96166ce1cfd77d75e83be4218239ec6f29fc18939a0",
+      "source_id": "50947108"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+      "source_url": "https://news.ycombinator.com/item?id=50946942",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:51.423963+00:00",
+      "published_at": "2026-12-18T04:22:26+00:00",
+      "period": null,
+      "product_url": "https://clackinator.explosion.fun/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 2,
+      "comments_count": 0,
+      "evidence": {
+        "id": 50946942,
+        "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+        "time": 1797567746,
+        "url": "https://clackinator.explosion.fun/",
+        "score": 2,
+        "descendants": 0
+      },
+      "response_sha256": "6fab95cf4c31d1ba14e242426633231bc5120a1cf0264b941e21fd9f60c13399",
+      "source_id": "50946942"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "source_url": "https://news.ycombinator.com/item?id=50944071",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:51.696010+00:00",
+      "published_at": "2026-12-17T22:45:21+00:00",
+      "period": null,
+      "product_url": "https://dotplane.ai/app",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 10,
+      "comments_count": 5,
+      "evidence": {
+        "id": 50944071,
+        "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+        "time": 1797547521,
+        "url": "https://dotplane.ai/app",
+        "score": 10,
+        "descendants": 5
+      },
+      "response_sha256": "8bda95331febcb5784e96399646dbccfec9ce9a03cb4d914e207cb9717a77725",
+      "source_id": "50944071"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "source_url": "https://news.ycombinator.com/item?id=50936869",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:51.968548+00:00",
+      "published_at": "2026-12-17T15:08:05+00:00",
+      "period": null,
+      "product_url": "https://www.impulselabs.ai/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 29,
+      "comments_count": 3,
+      "evidence": {
+        "id": 50936869,
+        "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "time": 1797520085,
+        "url": "https://www.impulselabs.ai/",
+        "score": 29,
+        "descendants": 3
+      },
+      "response_sha256": "ccdb114bab0113fd16f7ce6bb1042fbaff2f7c9a4ed0096cea906f0dbc918a00",
+      "source_id": "50936869"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+      "source_url": "https://news.ycombinator.com/item?id=50946815",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-18T06:15:52.233323+00:00",
+      "published_at": "2026-12-18T04:02:07+00:00",
+      "period": null,
+      "product_url": "https://flaremail.app/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 6,
+      "comments_count": 1,
+      "evidence": {
+        "id": 50946815,
+        "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "time": 1797566527,
+        "url": "https://flaremail.app/",
+        "score": 6,
+        "descendants": 1
+      },
+      "response_sha256": "7b23e08da328032f2306c613eb2fce8cf02a1c810f1dea9c880a16452c8f220e",
+      "source_id": "50946815"
     }
   ],
   "limitations": [
