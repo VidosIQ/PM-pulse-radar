@@ -1,6 +1,6 @@
 {
-  "run_id": "20261222T135257Z",
-  "completed_at": "2026-12-22T13:52:57.664152+00:00",
+  "run_id": "20261223T061549Z",
+  "completed_at": "2026-12-23T06:15:49.273007+00:00",
   "is_trial": false,
   "parser_version": "github-1.0",
   "sources": [
@@ -13,11 +13,11 @@
         "url": "https://productradar.ru/",
         "final_url": "https://productradar.ru/",
         "status": 200,
-        "fetched_at": "2026-12-22T13:52:52.631482+00:00",
-        "sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62"
+        "fetched_at": "2026-12-23T06:15:43.833669+00:00",
+        "sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7"
       },
-      "data_fetched_at": "2026-12-22T13:52:52.631482+00:00",
-      "attempted_at": "2026-12-22T13:52:52.641681+00:00"
+      "data_fetched_at": "2026-12-23T06:15:43.833669+00:00",
+      "attempted_at": "2026-12-23T06:15:43.846576+00:00"
     },
     {
       "source": "Habr / Product Radar",
@@ -28,18 +28,18 @@
         "url": "https://habr.com/ru/companies/productradar/articles/",
         "final_url": "https://habr.com/ru/companies/productradar/articles/",
         "status": 200,
-        "fetched_at": "2026-12-22T13:52:54.100446+00:00",
-        "sha256": "639ac43e56b63d25a8fa8e3b7322097dd6be92a4fe7843184b90cadfba907540"
+        "fetched_at": "2026-12-23T06:15:45.176100+00:00",
+        "sha256": "5c02c2564b0972a4ea123b465fb631b93861be09dfa8ec9f01c714f9df0b6351"
       },
       "metadata": {
         "url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "final_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "status": 200,
-        "fetched_at": "2026-12-22T13:52:55.230039+00:00",
-        "sha256": "0f4ab3de639aaa065d76383a5d1ebca471fe64b74bc35a9acb68dd598cba38a1"
+        "fetched_at": "2026-12-23T06:15:46.161843+00:00",
+        "sha256": "c763192c2c0bfe8c5d08e80dfa06b073cb3c3a4d532b9ab5889416465a056969"
       },
-      "data_fetched_at": "2026-12-22T13:52:55.230039+00:00",
-      "attempted_at": "2026-12-22T13:52:55.232086+00:00"
+      "data_fetched_at": "2026-12-23T06:15:46.161843+00:00",
+      "attempted_at": "2026-12-23T06:15:46.164230+00:00"
     },
     {
       "source": "Show HN",
@@ -50,11 +50,11 @@
         "url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "final_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "status": 200,
-        "fetched_at": "2026-12-22T13:52:55.353074+00:00",
-        "sha256": "4dc6e6d9533582859324e50cb79938d04199c41c8849ffc8fc67ee304e00a6fc"
+        "fetched_at": "2026-12-23T06:15:46.606268+00:00",
+        "sha256": "e676cf240c39f23f806e73ed8334acc3705fe79e290de034ec9f20ec6fba7166"
       },
-      "data_fetched_at": "2026-12-22T13:52:57.663905+00:00",
-      "attempted_at": "2026-12-22T13:52:57.664124+00:00"
+      "data_fetched_at": "2026-12-23T06:15:49.272672+00:00",
+      "attempted_at": "2026-12-23T06:15:49.272976+00:00"
     }
   ],
   "records": [
@@ -64,7 +64,7 @@
       "title": "Disform",
       "source_url": "https://productradar.ru/product/disform/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -74,16 +74,45 @@
         "Инструменты для владельцев сайтов"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 39,
+      "metric_value": 43,
       "comments_count": 5,
       "evidence": {
         "title": "Disform",
-        "data_votes": "39",
+        "data_votes": "43",
         "comments_text": "5",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
       "source_id": "22411"
+    },
+    {
+      "source": "Product Radar",
+      "record_type": "product_listing",
+      "title": "cinema plod",
+      "source_url": "https://productradar.ru/product/cinema-plod/",
+      "collection_url": "https://productradar.ru/",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
+      "published_at": null,
+      "period": "2026-12-21/2026-12-27",
+      "product_url": null,
+      "description": "140 кинокритиков и 69 тысяч рецензий из Telegram, чтобы найти кино на твой вкус",
+      "categories": [
+        "Мини-приложения Телеграм",
+        "Развлечения",
+        "🔥Хочу максимальную прожарку",
+        "🤝Ищу партнерства и коллабы"
+      ],
+      "metric_name": "Product Radar votes (data-votes)",
+      "metric_value": 38,
+      "comments_count": 4,
+      "evidence": {
+        "title": "cinema plod",
+        "data_votes": "38",
+        "comments_text": "4",
+        "period_datetime": "2026-12-21/2026-12-27"
+      },
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
+      "source_id": "19506"
     },
     {
       "source": "Product Radar",
@@ -91,7 +120,7 @@
       "title": "GETUGC",
       "source_url": "https://productradar.ru/product/getugc/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -105,15 +134,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 32,
+      "metric_value": 36,
       "comments_count": 2,
       "evidence": {
         "title": "GETUGC",
-        "data_votes": "32",
+        "data_votes": "36",
         "comments_text": "2",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
       "source_id": "21456"
     },
     {
@@ -122,7 +151,7 @@
       "title": "Lootbooks.ru",
       "source_url": "https://productradar.ru/product/lootbooks-ru/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -134,45 +163,44 @@
         "Социальные проекты"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 31,
-      "comments_count": 4,
+      "metric_value": 33,
+      "comments_count": 6,
       "evidence": {
         "title": "Lootbooks.ru",
-        "data_votes": "31",
-        "comments_text": "4",
+        "data_votes": "33",
+        "comments_text": "6",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
       "source_id": "21981"
     },
     {
       "source": "Product Radar",
       "record_type": "product_listing",
-      "title": "cinema plod",
-      "source_url": "https://productradar.ru/product/cinema-plod/",
+      "title": "Party Link",
+      "source_url": "https://productradar.ru/product/party-link/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
-      "description": "140 кинокритиков и 69 тысяч рецензий из Telegram, чтобы найти кино на твой вкус",
+      "description": "Платформа для пати-игр: общий экран и телефоны игроков для совместных развлечений.",
       "categories": [
-        "Мини-приложения Телеграм",
-        "Развлечения",
+        "🤝Ищу партнерства и коллабы",
         "🔥Хочу максимальную прожарку",
-        "🤝Ищу партнерства и коллабы"
+        "Развлечения"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 27,
-      "comments_count": 3,
+      "metric_value": 24,
+      "comments_count": 8,
       "evidence": {
-        "title": "cinema plod",
-        "data_votes": "27",
-        "comments_text": "3",
+        "title": "Party Link",
+        "data_votes": "24",
+        "comments_text": "8",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
-      "source_id": "19506"
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
+      "source_id": "21478"
     },
     {
       "source": "Product Radar",
@@ -180,7 +208,7 @@
       "title": "ФЛОУЕРП",
       "source_url": "https://productradar.ru/product/flouerp/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -192,15 +220,15 @@
         "Приложения и инструменты для учета финансов"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 19,
+      "metric_value": 22,
       "comments_count": 1,
       "evidence": {
         "title": "ФЛОУЕРП",
-        "data_votes": "19",
+        "data_votes": "22",
         "comments_text": "1",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
       "source_id": "18308"
     },
     {
@@ -209,7 +237,7 @@
       "title": "Витрима",
       "source_url": "https://productradar.ru/product/vitrima/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -224,43 +252,15 @@
       ],
       "metric_name": "Product Radar votes (data-votes)",
       "metric_value": 17,
-      "comments_count": 4,
+      "comments_count": 6,
       "evidence": {
         "title": "Витрима",
         "data_votes": "17",
-        "comments_text": "4",
-        "period_datetime": "2026-12-21/2026-12-27"
-      },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
-      "source_id": "18334"
-    },
-    {
-      "source": "Product Radar",
-      "record_type": "product_listing",
-      "title": "Party Link",
-      "source_url": "https://productradar.ru/product/party-link/",
-      "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
-      "published_at": null,
-      "period": "2026-12-21/2026-12-27",
-      "product_url": null,
-      "description": "Платформа для пати-игр: общий экран и телефоны игроков для совместных развлечений.",
-      "categories": [
-        "🤝Ищу партнерства и коллабы",
-        "🔥Хочу максимальную прожарку",
-        "Развлечения"
-      ],
-      "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 16,
-      "comments_count": 6,
-      "evidence": {
-        "title": "Party Link",
-        "data_votes": "16",
         "comments_text": "6",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
-      "source_id": "21478"
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
+      "source_id": "18334"
     },
     {
       "source": "Product Radar",
@@ -268,7 +268,7 @@
       "title": "CoupleCut — автомонтаж",
       "source_url": "https://productradar.ru/product/couplecut-avtomontazh/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -279,15 +279,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 12,
-      "comments_count": 3,
+      "metric_value": 16,
+      "comments_count": 6,
       "evidence": {
         "title": "CoupleCut — автомонтаж",
-        "data_votes": "12",
-        "comments_text": "3",
+        "data_votes": "16",
+        "comments_text": "6",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
       "source_id": "19045"
     },
     {
@@ -296,7 +296,7 @@
       "title": "Транспорт Менеджер",
       "source_url": "https://productradar.ru/product/transport-menedzher/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -308,47 +308,44 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 11,
+      "metric_value": 14,
       "comments_count": 2,
       "evidence": {
         "title": "Транспорт Менеджер",
-        "data_votes": "11",
+        "data_votes": "14",
         "comments_text": "2",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
       "source_id": "18268"
     },
     {
       "source": "Product Radar",
       "record_type": "product_listing",
-      "title": "Fmly — Семейный планер",
-      "source_url": "https://productradar.ru/product/fmly-semejnyj-planer/",
+      "title": "svoiglobal.com",
+      "source_url": "https://productradar.ru/product/svoiglobal-com/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-22T13:52:52.631482+00:00",
+      "fetched_at": "2026-12-23T06:15:43.833669+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
-      "description": "fmly: семейный планер. Дела, календарь, привычки, бюджет и покупки для всей семьи",
+      "description": "Видеовстречи небольшими группами по интересам: AI подбирает людей, с которыми будет о чём поговорить",
       "categories": [
         "💰Рассматриваю финансирование",
         "🤝Ищу партнерства и коллабы",
-        "Сервисы для управления проектами",
-        "Совместная работа",
-        "Управление знаниями (базы знаний)",
-        "Приложения и инструменты для учета финансов"
+        "Социальные проекты"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 11,
+      "metric_value": 14,
       "comments_count": 3,
       "evidence": {
-        "title": "Fmly — Семейный планер",
-        "data_votes": "11",
+        "title": "svoiglobal.com",
+        "data_votes": "14",
         "comments_text": "3",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "7f7a2fbfc4167fcb88f1307690c8e64cdb0949d7adac7b2e70816647a33ace62",
-      "source_id": "20033"
+      "response_sha256": "12cd7d9c497da978c4775eac8247bd6e77b7e7d7e0559bdd264a6efd138a22d7",
+      "source_id": "21824"
     },
     {
       "source": "Habr / Product Radar",
@@ -356,7 +353,7 @@
       "title": "ИИ‑хакер по подписке, игры для семьи и компании на общем экране и ещё 10 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1123250/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-22T13:52:55.230039+00:00",
+      "fetched_at": "2026-12-23T06:15:46.161843+00:00",
       "published_at": "2026-12-22T05:45:57+00:00",
       "period": null,
       "product_url": null,
@@ -379,7 +376,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1123250/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 22 Dec 2026 05:45:57 GMT"
       },
-      "response_sha256": "0f4ab3de639aaa065d76383a5d1ebca471fe64b74bc35a9acb68dd598cba38a1",
+      "response_sha256": "c763192c2c0bfe8c5d08e80dfa06b073cb3c3a4d532b9ab5889416465a056969",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1123250/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -389,7 +386,7 @@
       "title": "Защита контента от пиратов, адаптация резюме под ATS-фильтры и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1120098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-22T13:52:55.230039+00:00",
+      "fetched_at": "2026-12-23T06:15:46.161843+00:00",
       "published_at": "2026-12-15T05:46:00+00:00",
       "period": null,
       "product_url": null,
@@ -413,7 +410,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1120098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 15 Dec 2026 05:46:00 GMT"
       },
-      "response_sha256": "0f4ab3de639aaa065d76383a5d1ebca471fe64b74bc35a9acb68dd598cba38a1",
+      "response_sha256": "c763192c2c0bfe8c5d08e80dfa06b073cb3c3a4d532b9ab5889416465a056969",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1120098/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -423,7 +420,7 @@
       "title": "Планировщик, запоминающий договоренности, ИИ‑агент для отдела продаж и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-22T13:52:55.230039+00:00",
+      "fetched_at": "2026-12-23T06:15:46.161843+00:00",
       "published_at": "2026-12-08T05:46:18+00:00",
       "period": null,
       "product_url": null,
@@ -447,7 +444,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 08 Dec 2026 05:46:18 GMT"
       },
-      "response_sha256": "0f4ab3de639aaa065d76383a5d1ebca471fe64b74bc35a9acb68dd598cba38a1",
+      "response_sha256": "c763192c2c0bfe8c5d08e80dfa06b073cb3c3a4d532b9ab5889416465a056969",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1117028/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -457,7 +454,7 @@
       "title": "Контроль диабета вашего питомца, все инструменты для репетиторов в одном месте и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-22T13:52:55.230039+00:00",
+      "fetched_at": "2026-12-23T06:15:46.161843+00:00",
       "published_at": "2026-12-01T05:45:50+00:00",
       "period": null,
       "product_url": null,
@@ -481,7 +478,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 01 Dec 2026 05:45:50 GMT"
       },
-      "response_sha256": "0f4ab3de639aaa065d76383a5d1ebca471fe64b74bc35a9acb68dd598cba38a1",
+      "response_sha256": "c763192c2c0bfe8c5d08e80dfa06b073cb3c3a4d532b9ab5889416465a056969",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114184/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -491,7 +488,7 @@
       "title": "10 перспективных российских стартапов — октябрь 2026 года",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-22T13:52:55.230039+00:00",
+      "fetched_at": "2026-12-23T06:15:46.161843+00:00",
       "published_at": "2026-11-30T11:59:22+00:00",
       "period": null,
       "product_url": null,
@@ -514,269 +511,269 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Mon, 30 Nov 2026 11:59:22 GMT"
       },
-      "response_sha256": "0f4ab3de639aaa065d76383a5d1ebca471fe64b74bc35a9acb68dd598cba38a1",
+      "response_sha256": "c763192c2c0bfe8c5d08e80dfa06b073cb3c3a4d532b9ab5889416465a056969",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114044/",
       "author": "tw0face (Product Radar)"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "source_url": "https://news.ycombinator.com/item?id=50987780",
+      "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+      "source_url": "https://news.ycombinator.com/item?id=51017713",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:55.572292+00:00",
-      "published_at": "2026-12-21T08:55:01+00:00",
+      "fetched_at": "2026-12-23T06:15:46.914975+00:00",
+      "published_at": "2026-12-23T02:52:30+00:00",
       "period": null,
-      "product_url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "product_url": "https://github.com/plattegruber/kitbash-ui",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 249,
-      "comments_count": 39,
+      "metric_value": 15,
+      "comments_count": 2,
       "evidence": {
-        "id": 50987780,
-        "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-        "time": 1797843301,
-        "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-        "score": 249,
-        "descendants": 39
+        "id": 51017713,
+        "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+        "time": 1797994350,
+        "url": "https://github.com/plattegruber/kitbash-ui",
+        "score": 15,
+        "descendants": 2
       },
-      "response_sha256": "50d75f450c00ee6a91b1efcaf3d0d1741229cf1936754e0015205ae8bfb0a0e6",
-      "source_id": "50987780"
+      "response_sha256": "6634b509dcd4fa8bd1f6a7566d276e38f3c0127ca8c6cb4d40140c7652875e00",
+      "source_id": "51017713"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "source_url": "https://news.ycombinator.com/item?id=51000025",
+      "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+      "source_url": "https://news.ycombinator.com/item?id=50991571",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:55.796168+00:00",
-      "published_at": "2026-12-22T00:48:53+00:00",
+      "fetched_at": "2026-12-23T06:15:47.257298+00:00",
+      "published_at": "2026-12-21T15:01:32+00:00",
       "period": null,
-      "product_url": "https://mesmer.tools/free-tools/tts-generator",
+      "product_url": "https://github.com/Eginn-33/DuoInput",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 206,
-      "comments_count": 43,
+      "metric_value": 18,
+      "comments_count": 3,
       "evidence": {
-        "id": 51000025,
-        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-        "time": 1797900533,
-        "url": "https://mesmer.tools/free-tools/tts-generator",
-        "score": 206,
-        "descendants": 43
+        "id": 50991571,
+        "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+        "time": 1797865292,
+        "url": "https://github.com/Eginn-33/DuoInput",
+        "score": 18,
+        "descendants": 3
       },
-      "response_sha256": "9c14057b74ced08dcbf619605a1d0ee50410a032fa020d41b0e66877caa0e5fa",
-      "source_id": "51000025"
+      "response_sha256": "0b208fa962bf87cd327eb4c7f1121dd017117e0c1c254c51ffd05e73dc10fdb1",
+      "source_id": "50991571"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "source_url": "https://news.ycombinator.com/item?id=51001491",
+      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+      "source_url": "https://news.ycombinator.com/item?id=50995450",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:56.036628+00:00",
-      "published_at": "2026-12-22T03:39:25+00:00",
+      "fetched_at": "2026-12-23T06:15:47.496558+00:00",
+      "published_at": "2026-12-21T19:21:41+00:00",
       "period": null,
-      "product_url": "https://github.com/day50-dev/unrefuse",
+      "product_url": "https://github.com/Prestical/BreadPilot",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 107,
-      "comments_count": 13,
-      "evidence": {
-        "id": 51001491,
-        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-        "time": 1797910765,
-        "url": "https://github.com/day50-dev/unrefuse",
-        "score": 107,
-        "descendants": 13
-      },
-      "response_sha256": "bd6be7716cf8bba65d84763bdf9b9abc396e11700f5c78dbfd3dc779f095ba67",
-      "source_id": "51001491"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Nginr – A web server, reverse proxy and load balancer in Rust",
-      "source_url": "https://news.ycombinator.com/item?id=51006252",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:56.266352+00:00",
-      "published_at": "2026-12-22T13:21:48+00:00",
-      "period": null,
-      "product_url": "https://github.com/svviitzerland/nginr",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 2,
+      "metric_value": 17,
       "comments_count": 1,
       "evidence": {
-        "id": 51006252,
-        "title": "Show HN: Nginr – A web server, reverse proxy and load balancer in Rust",
-        "time": 1797945708,
-        "url": "https://github.com/svviitzerland/nginr",
-        "score": 2,
+        "id": 50995450,
+        "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+        "time": 1797880901,
+        "url": "https://github.com/Prestical/BreadPilot",
+        "score": 17,
         "descendants": 1
       },
-      "response_sha256": "5831480196284753e7c3feda8e7ef869b623377dfe07599ab0800d66318546bf",
-      "source_id": "51006252"
+      "response_sha256": "4fdd83819144b260020bdfac709a0d61e835d82772a53506b52bc22155b807cc",
+      "source_id": "50995450"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Grid Wrangler – keep Britain's power grid at 50 Hz (arcade game)",
-      "source_url": "https://news.ycombinator.com/item?id=51005463",
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "source_url": "https://news.ycombinator.com/item?id=51011417",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:56.531225+00:00",
-      "published_at": "2026-12-22T12:05:37+00:00",
+      "fetched_at": "2026-12-23T06:15:47.774848+00:00",
+      "published_at": "2026-12-22T18:58:47+00:00",
       "period": null,
-      "product_url": "https://gridalert.co.uk/grid-wrangler/play/",
+      "product_url": "https://github.com/lone-lang/lone",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 3,
-      "comments_count": 0,
+      "metric_value": 44,
+      "comments_count": 12,
       "evidence": {
-        "id": 51005463,
-        "title": "Show HN: Grid Wrangler – keep Britain's power grid at 50 Hz (arcade game)",
-        "time": 1797941137,
-        "url": "https://gridalert.co.uk/grid-wrangler/play/",
-        "score": 3,
-        "descendants": 0
+        "id": 51011417,
+        "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+        "time": 1797965927,
+        "url": "https://github.com/lone-lang/lone",
+        "score": 44,
+        "descendants": 12
       },
-      "response_sha256": "1ee42e78f96be04e089fe33ed4ba3505b20b5ad8aeb6e3f7c10634b23c2af76f",
-      "source_id": "51005463"
+      "response_sha256": "8073aef53682816a89fdcf8826093f6fca6a2dcde121a1ba61667d5c86a9364e",
+      "source_id": "51011417"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Smartest Chess Country – Fast no-login chess ranked by country",
-      "source_url": "https://news.ycombinator.com/item?id=51004418",
+      "title": "Show HN: Walk through Apple's first office",
+      "source_url": "https://news.ycombinator.com/item?id=51010356",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:56.750941+00:00",
-      "published_at": "2026-12-22T10:17:02+00:00",
+      "fetched_at": "2026-12-23T06:15:48.019639+00:00",
+      "published_at": "2026-12-22T17:47:17+00:00",
       "period": null,
-      "product_url": "https://smartestchesscountry.vercel.app/",
+      "product_url": "https://www.designshippers.com/apple/#walk",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 4,
-      "comments_count": 1,
-      "evidence": {
-        "id": 51004418,
-        "title": "Show HN: Smartest Chess Country – Fast no-login chess ranked by country",
-        "time": 1797934622,
-        "url": "https://smartestchesscountry.vercel.app/",
-        "score": 4,
-        "descendants": 1
-      },
-      "response_sha256": "c87ee75754616f9972eae0e15ad482acba2a2485f1838c0403d41281a2ed3439",
-      "source_id": "51004418"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-      "source_url": "https://news.ycombinator.com/item?id=51003559",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:56.992185+00:00",
-      "published_at": "2026-12-22T08:44:37+00:00",
-      "period": null,
-      "product_url": null,
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 24,
+      "metric_value": 55,
       "comments_count": 7,
       "evidence": {
-        "id": 51003559,
-        "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
-        "time": 1797929077,
-        "url": null,
-        "score": 24,
+        "id": 51010356,
+        "title": "Show HN: Walk through Apple's first office",
+        "time": 1797961637,
+        "url": "https://www.designshippers.com/apple/#walk",
+        "score": 55,
         "descendants": 7
       },
-      "response_sha256": "13fce730f23f2a17a71c39a6d25d2c034dc90f4deee844fbd678a1ec73f3a7d9",
-      "source_id": "51003559"
+      "response_sha256": "d20ced8bb5880c1f804b27d6c441b9c5ebcceae5df446d6e5a990f4e0a3127da",
+      "source_id": "51010356"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: I built an HTML tool that decodes HN comment history",
-      "source_url": "https://news.ycombinator.com/item?id=50983680",
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "source_url": "https://news.ycombinator.com/item?id=51010129",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:57.225892+00:00",
-      "published_at": "2026-12-21T00:43:56+00:00",
+      "fetched_at": "2026-12-23T06:15:48.264085+00:00",
+      "published_at": "2026-12-22T17:33:23+00:00",
       "period": null,
-      "product_url": "https://abixb.github.io/hindsight/",
+      "product_url": "https://github.com/mr-karan/paraph",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 38,
-      "comments_count": 29,
+      "metric_value": 59,
+      "comments_count": 11,
       "evidence": {
-        "id": 50983680,
-        "title": "Show HN: I built an HTML tool that decodes HN comment history",
-        "time": 1797813836,
-        "url": "https://abixb.github.io/hindsight/",
-        "score": 38,
-        "descendants": 29
+        "id": 51010129,
+        "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+        "time": 1797960803,
+        "url": "https://github.com/mr-karan/paraph",
+        "score": 59,
+        "descendants": 11
       },
-      "response_sha256": "e14c0cf93948d6cd53e04ef3e7224dbc3313024e890f0f7313d7e3aeaa947aa1",
-      "source_id": "50983680"
+      "response_sha256": "bc54246780393a158816bed563d4919617ca36b83091c1ec3aaf3e6b4022d7e3",
+      "source_id": "51010129"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Security monitoring your customers can rely on",
-      "source_url": "https://news.ycombinator.com/item?id=51004748",
+      "title": "Show HN: Libraries.ink – a home for the books you own",
+      "source_url": "https://news.ycombinator.com/item?id=51016073",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:57.444884+00:00",
-      "published_at": "2026-12-22T10:52:38+00:00",
+      "fetched_at": "2026-12-23T06:15:48.502909+00:00",
+      "published_at": "2026-12-23T00:00:14+00:00",
       "period": null,
-      "product_url": "https://vibe-eval.com/",
+      "product_url": "https://libraries.ink",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 2,
-      "comments_count": 0,
+      "metric_value": 8,
+      "comments_count": 1,
       "evidence": {
-        "id": 51004748,
-        "title": "Show HN: Security monitoring your customers can rely on",
-        "time": 1797936758,
-        "url": "https://vibe-eval.com/",
-        "score": 2,
-        "descendants": 0
+        "id": 51016073,
+        "title": "Show HN: Libraries.ink – a home for the books you own",
+        "time": 1797984014,
+        "url": "https://libraries.ink",
+        "score": 8,
+        "descendants": 1
       },
-      "response_sha256": "3a342ca5a184c0297f426e24b6eb24ddb61ab93ca94217b389ad3c44430f3db5",
-      "source_id": "51004748"
+      "response_sha256": "132e735d2fbcdfcabaff84fb890f95bc5ffc121c344d1ffd426eaa3764f1c287",
+      "source_id": "51016073"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Overheard – Free, open-source meeting recorder for Mac",
-      "source_url": "https://news.ycombinator.com/item?id=51003878",
+      "title": "Show HN: Native macOS Immich App",
+      "source_url": "https://news.ycombinator.com/item?id=51008514",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-22T13:52:57.663905+00:00",
-      "published_at": "2026-12-22T09:16:30+00:00",
+      "fetched_at": "2026-12-23T06:15:48.750067+00:00",
+      "published_at": "2026-12-22T15:53:08+00:00",
       "period": null,
-      "product_url": "https://github.com/anonbeat1/overheard",
+      "product_url": "https://semblense.ricobeck.de",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 2,
-      "comments_count": 0,
+      "metric_value": 87,
+      "comments_count": 25,
       "evidence": {
-        "id": 51003878,
-        "title": "Show HN: Overheard – Free, open-source meeting recorder for Mac",
-        "time": 1797930990,
-        "url": "https://github.com/anonbeat1/overheard",
-        "score": 2,
-        "descendants": 0
+        "id": 51008514,
+        "title": "Show HN: Native macOS Immich App",
+        "time": 1797954788,
+        "url": "https://semblense.ricobeck.de",
+        "score": 87,
+        "descendants": 25
       },
-      "response_sha256": "baf758a67451da5136d9faee0f0d32ce1dfa3c87fe228f242a864466933d36fe",
-      "source_id": "51003878"
+      "response_sha256": "f1eb284d3546fb31f51c869f7ef94aea82a30a6ede41eadb08d6f750c08c64d3",
+      "source_id": "51008514"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "source_url": "https://news.ycombinator.com/item?id=51017780",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-23T06:15:48.985429+00:00",
+      "published_at": "2026-12-23T03:00:31+00:00",
+      "period": null,
+      "product_url": "https://github.com/zachgrayio/freehands",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 8,
+      "comments_count": 5,
+      "evidence": {
+        "id": 51017780,
+        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "time": 1797994831,
+        "url": "https://github.com/zachgrayio/freehands",
+        "score": 8,
+        "descendants": 5
+      },
+      "response_sha256": "e21ce04a28c959bd72c53c20c0425bf0d5621e0b61c036c026f123daba85483a",
+      "source_id": "51017780"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "source_url": "https://news.ycombinator.com/item?id=51006898",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-23T06:15:49.272672+00:00",
+      "published_at": "2026-12-22T14:07:34+00:00",
+      "period": null,
+      "product_url": "https://apollo.rokas.dev/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 70,
+      "comments_count": 35,
+      "evidence": {
+        "id": 51006898,
+        "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+        "time": 1797948454,
+        "url": "https://apollo.rokas.dev/",
+        "score": 70,
+        "descendants": 35
+      },
+      "response_sha256": "537b001604c0bd12349008dd2095b165556e3fa3c7306658a07960d2ba92b82a",
+      "source_id": "51006898"
     }
   ],
   "limitations": [
