@@ -1,6 +1,6 @@
 {
-  "run_id": "20261226T061605Z",
-  "completed_at": "2026-12-26T06:16:05.539954+00:00",
+  "run_id": "20261226T125313Z",
+  "completed_at": "2026-12-26T12:53:13.502995+00:00",
   "is_trial": false,
   "parser_version": "github-1.0",
   "sources": [
@@ -13,11 +13,11 @@
         "url": "https://productradar.ru/",
         "final_url": "https://productradar.ru/",
         "status": 200,
-        "fetched_at": "2026-12-26T06:16:00.126213+00:00",
-        "sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a"
+        "fetched_at": "2026-12-26T12:53:07.626350+00:00",
+        "sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1"
       },
-      "data_fetched_at": "2026-12-26T06:16:00.126213+00:00",
-      "attempted_at": "2026-12-26T06:16:00.136108+00:00"
+      "data_fetched_at": "2026-12-26T12:53:07.626350+00:00",
+      "attempted_at": "2026-12-26T12:53:07.638304+00:00"
     },
     {
       "source": "Habr / Product Radar",
@@ -28,18 +28,18 @@
         "url": "https://habr.com/ru/companies/productradar/articles/",
         "final_url": "https://habr.com/ru/companies/productradar/articles/",
         "status": 200,
-        "fetched_at": "2026-12-26T06:16:01.512970+00:00",
-        "sha256": "00e0681e3e3f84ef934d7d06b23631dfa00c6463414b356299d9a782ee5132e4"
+        "fetched_at": "2026-12-26T12:53:09.269744+00:00",
+        "sha256": "61866b43c7b5d6381da8b340d13f2ec5ab3477b232fae5dc18295170f8288659"
       },
       "metadata": {
         "url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "final_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
         "status": 200,
-        "fetched_at": "2026-12-26T06:16:02.727439+00:00",
-        "sha256": "220a49371c40b0b89a2505c83b34ba6a13b4a39a0789efb96567dd649f659be5"
+        "fetched_at": "2026-12-26T12:53:10.766870+00:00",
+        "sha256": "c9f773dc7a17b8e5fbab07d580043a5e1f11e915bde6e9103acd0fde8f91c1d0"
       },
-      "data_fetched_at": "2026-12-26T06:16:02.727439+00:00",
-      "attempted_at": "2026-12-26T06:16:02.729339+00:00"
+      "data_fetched_at": "2026-12-26T12:53:10.766870+00:00",
+      "attempted_at": "2026-12-26T12:53:10.768997+00:00"
     },
     {
       "source": "Show HN",
@@ -50,11 +50,11 @@
         "url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "final_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
         "status": 200,
-        "fetched_at": "2026-12-26T06:16:02.882510+00:00",
-        "sha256": "13c1c0eb67036104b4d5d7d5fde5d1898f0974e2fee87a82ad01bc3775cbf121"
+        "fetched_at": "2026-12-26T12:53:10.893213+00:00",
+        "sha256": "b07544a1ca379b99eddb15b68d3a0d488e2daa97a0adc571fdeecde5d529ae38"
       },
-      "data_fetched_at": "2026-12-26T06:16:05.539699+00:00",
-      "attempted_at": "2026-12-26T06:16:05.539927+00:00"
+      "data_fetched_at": "2026-12-26T12:53:13.502702+00:00",
+      "attempted_at": "2026-12-26T12:53:13.502973+00:00"
     }
   ],
   "records": [
@@ -64,7 +64,7 @@
       "title": "cinema plod",
       "source_url": "https://productradar.ru/product/cinema-plod/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -76,15 +76,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 137,
-      "comments_count": 11,
+      "metric_value": 146,
+      "comments_count": 15,
       "evidence": {
         "title": "cinema plod",
-        "data_votes": "137",
-        "comments_text": "11",
+        "data_votes": "146",
+        "comments_text": "15",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "19506"
     },
     {
@@ -93,7 +93,7 @@
       "title": "GETUGC",
       "source_url": "https://productradar.ru/product/getugc/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -107,15 +107,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 136,
+      "metric_value": 140,
       "comments_count": 8,
       "evidence": {
         "title": "GETUGC",
-        "data_votes": "136",
+        "data_votes": "140",
         "comments_text": "8",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "21456"
     },
     {
@@ -124,7 +124,7 @@
       "title": "Disform",
       "source_url": "https://productradar.ru/product/disform/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -135,15 +135,15 @@
         "Инструменты для владельцев сайтов"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 87,
-      "comments_count": 7,
+      "metric_value": 90,
+      "comments_count": 8,
       "evidence": {
         "title": "Disform",
-        "data_votes": "87",
-        "comments_text": "7",
+        "data_votes": "90",
+        "comments_text": "8",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "22411"
     },
     {
@@ -152,7 +152,7 @@
       "title": "Lootbooks.ru",
       "source_url": "https://productradar.ru/product/lootbooks-ru/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -164,15 +164,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 48,
+      "metric_value": 50,
       "comments_count": 6,
       "evidence": {
         "title": "Lootbooks.ru",
-        "data_votes": "48",
+        "data_votes": "50",
         "comments_text": "6",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "21981"
     },
     {
@@ -181,7 +181,7 @@
       "title": "Party Link",
       "source_url": "https://productradar.ru/product/party-link/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -192,15 +192,15 @@
         "Развлечения"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 43,
+      "metric_value": 45,
       "comments_count": 9,
       "evidence": {
         "title": "Party Link",
-        "data_votes": "43",
+        "data_votes": "45",
         "comments_text": "9",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "21478"
     },
     {
@@ -209,7 +209,7 @@
       "title": "Витрима",
       "source_url": "https://productradar.ru/product/vitrima/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -223,15 +223,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 38,
-      "comments_count": 8,
+      "metric_value": 40,
+      "comments_count": 10,
       "evidence": {
         "title": "Витрима",
-        "data_votes": "38",
-        "comments_text": "8",
+        "data_votes": "40",
+        "comments_text": "10",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "18334"
     },
     {
@@ -240,7 +240,7 @@
       "title": "ФЛОУЕРП",
       "source_url": "https://productradar.ru/product/flouerp/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -252,15 +252,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 34,
+      "metric_value": 36,
       "comments_count": 1,
       "evidence": {
         "title": "ФЛОУЕРП",
-        "data_votes": "34",
+        "data_votes": "36",
         "comments_text": "1",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "18308"
     },
     {
@@ -269,7 +269,7 @@
       "title": "svoiglobal.com",
       "source_url": "https://productradar.ru/product/svoiglobal-com/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -280,15 +280,15 @@
         "Социальные проекты"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 32,
+      "metric_value": 35,
       "comments_count": 6,
       "evidence": {
         "title": "svoiglobal.com",
-        "data_votes": "32",
+        "data_votes": "35",
         "comments_text": "6",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "21824"
     },
     {
@@ -297,7 +297,7 @@
       "title": "CoupleCut — автомонтаж",
       "source_url": "https://productradar.ru/product/couplecut-avtomontazh/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -308,15 +308,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 30,
+      "metric_value": 32,
       "comments_count": 8,
       "evidence": {
         "title": "CoupleCut — автомонтаж",
-        "data_votes": "30",
+        "data_votes": "32",
         "comments_text": "8",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "19045"
     },
     {
@@ -325,7 +325,7 @@
       "title": "Транспорт Менеджер",
       "source_url": "https://productradar.ru/product/transport-menedzher/",
       "collection_url": "https://productradar.ru/",
-      "fetched_at": "2026-12-26T06:16:00.126213+00:00",
+      "fetched_at": "2026-12-26T12:53:07.626350+00:00",
       "published_at": null,
       "period": "2026-12-21/2026-12-27",
       "product_url": null,
@@ -337,15 +337,15 @@
         "🤝Ищу партнерства и коллабы"
       ],
       "metric_name": "Product Radar votes (data-votes)",
-      "metric_value": 29,
+      "metric_value": 31,
       "comments_count": 3,
       "evidence": {
         "title": "Транспорт Менеджер",
-        "data_votes": "29",
+        "data_votes": "31",
         "comments_text": "3",
         "period_datetime": "2026-12-21/2026-12-27"
       },
-      "response_sha256": "0f44fb6bf3b420677712aa8f32b3ee298a317df8828c3202eba3a54d2ef31d0a",
+      "response_sha256": "1a032c5085d549c4aa2da21aa3d7378199d3608c61239c0b59eb7a9f5a6140f1",
       "source_id": "18268"
     },
     {
@@ -354,7 +354,7 @@
       "title": "ИИ‑хакер по подписке, игры для семьи и компании на общем экране и ещё 10 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1123250/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-26T06:16:02.727439+00:00",
+      "fetched_at": "2026-12-26T12:53:10.766870+00:00",
       "published_at": "2026-12-22T05:45:57+00:00",
       "period": null,
       "product_url": null,
@@ -377,7 +377,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1123250/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 22 Dec 2026 05:45:57 GMT"
       },
-      "response_sha256": "220a49371c40b0b89a2505c83b34ba6a13b4a39a0789efb96567dd649f659be5",
+      "response_sha256": "c9f773dc7a17b8e5fbab07d580043a5e1f11e915bde6e9103acd0fde8f91c1d0",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1123250/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -387,7 +387,7 @@
       "title": "Защита контента от пиратов, адаптация резюме под ATS-фильтры и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1120098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-26T06:16:02.727439+00:00",
+      "fetched_at": "2026-12-26T12:53:10.766870+00:00",
       "published_at": "2026-12-15T05:46:00+00:00",
       "period": null,
       "product_url": null,
@@ -411,7 +411,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1120098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 15 Dec 2026 05:46:00 GMT"
       },
-      "response_sha256": "220a49371c40b0b89a2505c83b34ba6a13b4a39a0789efb96567dd649f659be5",
+      "response_sha256": "c9f773dc7a17b8e5fbab07d580043a5e1f11e915bde6e9103acd0fde8f91c1d0",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1120098/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -421,7 +421,7 @@
       "title": "Планировщик, запоминающий договоренности, ИИ‑агент для отдела продаж и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-26T06:16:02.727439+00:00",
+      "fetched_at": "2026-12-26T12:53:10.766870+00:00",
       "published_at": "2026-12-08T05:46:18+00:00",
       "period": null,
       "product_url": null,
@@ -445,7 +445,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1117028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 08 Dec 2026 05:46:18 GMT"
       },
-      "response_sha256": "220a49371c40b0b89a2505c83b34ba6a13b4a39a0789efb96567dd649f659be5",
+      "response_sha256": "c9f773dc7a17b8e5fbab07d580043a5e1f11e915bde6e9103acd0fde8f91c1d0",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1117028/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -455,7 +455,7 @@
       "title": "Контроль диабета вашего питомца, все инструменты для репетиторов в одном месте и ещё 8 российских стартапов",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-26T06:16:02.727439+00:00",
+      "fetched_at": "2026-12-26T12:53:10.766870+00:00",
       "published_at": "2026-12-01T05:45:50+00:00",
       "period": null,
       "product_url": null,
@@ -479,7 +479,7 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Tue, 01 Dec 2026 05:45:50 GMT"
       },
-      "response_sha256": "220a49371c40b0b89a2505c83b34ba6a13b4a39a0789efb96567dd649f659be5",
+      "response_sha256": "c9f773dc7a17b8e5fbab07d580043a5e1f11e915bde6e9103acd0fde8f91c1d0",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114184/",
       "author": "Artur_pro_333 (Product Radar)"
     },
@@ -489,7 +489,7 @@
       "title": "10 перспективных российских стартапов — октябрь 2026 года",
       "source_url": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
       "collection_url": "https://habr.com/ru/rss/companies/productradar/articles/?fl=ru",
-      "fetched_at": "2026-12-26T06:16:02.727439+00:00",
+      "fetched_at": "2026-12-26T12:53:10.766870+00:00",
       "published_at": "2026-11-30T11:59:22+00:00",
       "period": null,
       "product_url": null,
@@ -512,35 +512,35 @@
         "rss_link": "https://habr.com/ru/companies/productradar/articles/1114044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=corporate_blog",
         "pubDate": "Mon, 30 Nov 2026 11:59:22 GMT"
       },
-      "response_sha256": "220a49371c40b0b89a2505c83b34ba6a13b4a39a0789efb96567dd649f659be5",
+      "response_sha256": "c9f773dc7a17b8e5fbab07d580043a5e1f11e915bde6e9103acd0fde8f91c1d0",
       "source_id": "https://habr.com/ru/companies/productradar/articles/1114044/",
       "author": "tw0face (Product Radar)"
     },
     {
       "source": "Show HN",
       "record_type": "project_post",
-      "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
-      "source_url": "https://news.ycombinator.com/item?id=51057166",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "source_url": "https://news.ycombinator.com/item?id=51059526",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:03.146505+00:00",
-      "published_at": "2026-12-26T03:48:53+00:00",
+      "fetched_at": "2026-12-26T12:53:11.155822+00:00",
+      "published_at": "2026-12-26T10:26:18+00:00",
       "period": null,
-      "product_url": "https://github.com/ajensenwaud/sparkish",
+      "product_url": "https://github.com/MaxGramser/homeassistant_espscreen",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 4,
-      "comments_count": 0,
+      "metric_value": 69,
+      "comments_count": 9,
       "evidence": {
-        "id": 51057166,
-        "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
-        "time": 1798256933,
-        "url": "https://github.com/ajensenwaud/sparkish",
-        "score": 4,
-        "descendants": 0
+        "id": 51059526,
+        "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+        "time": 1798280778,
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "score": 69,
+        "descendants": 9
       },
-      "response_sha256": "cad043cc2679a44f645f900814a6b65ac6838773f77888849c8b582aaf8718b4",
-      "source_id": "51057166"
+      "response_sha256": "3713996eeefee2663cf76bccff03bd922b55eb7b7c1ea2c85bb2298297bf07d1",
+      "source_id": "51059526"
     },
     {
       "source": "Show HN",
@@ -548,24 +548,24 @@
       "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
       "source_url": "https://news.ycombinator.com/item?id=51051890",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:03.412966+00:00",
+      "fetched_at": "2026-12-26T12:53:11.414122+00:00",
       "published_at": "2026-12-25T17:48:18+00:00",
       "period": null,
       "product_url": "https://github.com/italianconcerto/roguelm",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 76,
-      "comments_count": 10,
+      "metric_value": 83,
+      "comments_count": 11,
       "evidence": {
         "id": 51051890,
         "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
         "time": 1798220898,
         "url": "https://github.com/italianconcerto/roguelm",
-        "score": 76,
-        "descendants": 10
+        "score": 83,
+        "descendants": 11
       },
-      "response_sha256": "f16343bb854a75cf0592ae7402e919cc0eb5839bcaf6ccb6b5cb1b550a0d673f",
+      "response_sha256": "a360de2bb7e489e429f5ae5781c0f4c57a1f4c31949926dfeab2e1aa2e615ddf",
       "source_id": "51051890"
     },
     {
@@ -574,25 +574,51 @@
       "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
       "source_url": "https://news.ycombinator.com/item?id=51051252",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:03.676494+00:00",
+      "fetched_at": "2026-12-26T12:53:11.672497+00:00",
       "published_at": "2026-12-25T16:49:28+00:00",
       "period": null,
       "product_url": "https://rejigged.app/",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 78,
-      "comments_count": 22,
+      "metric_value": 85,
+      "comments_count": 23,
       "evidence": {
         "id": 51051252,
         "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
         "time": 1798217368,
         "url": "https://rejigged.app/",
-        "score": 78,
-        "descendants": 22
+        "score": 85,
+        "descendants": 23
       },
-      "response_sha256": "dfcef565337c1789b5c9d31e33bc145c3eac03e4fa56c5f16e8f6eecad23a6a8",
+      "response_sha256": "2c924b206457c82d5fbae6b00323bace152323ccfefb37d5367694bb725cd76b",
       "source_id": "51051252"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Christmas Movie Town – find movie characters hidden in a small town",
+      "source_url": "https://news.ycombinator.com/item?id=51059337",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-26T12:53:11.942930+00:00",
+      "published_at": "2026-12-26T09:51:17+00:00",
+      "period": null,
+      "product_url": "https://christmas.artconnects.club/",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 2,
+      "comments_count": 0,
+      "evidence": {
+        "id": 51059337,
+        "title": "Show HN: Christmas Movie Town – find movie characters hidden in a small town",
+        "time": 1798278677,
+        "url": "https://christmas.artconnects.club/",
+        "score": 2,
+        "descendants": 0
+      },
+      "response_sha256": "a0cf809e3f7ba8501be4c2ab54ca9f4a7c0dbb0e4a3da159d6901ddfbafc8824",
+      "source_id": "51059337"
     },
     {
       "source": "Show HN",
@@ -600,24 +626,24 @@
       "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
       "source_url": "https://news.ycombinator.com/item?id=51057430",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:03.957539+00:00",
+      "fetched_at": "2026-12-26T12:53:12.203741+00:00",
       "published_at": "2026-12-26T04:32:09+00:00",
       "period": null,
       "product_url": "https://github.com/frizzoot/Scuro",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 3,
-      "comments_count": 0,
+      "metric_value": 5,
+      "comments_count": 1,
       "evidence": {
         "id": 51057430,
         "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
         "time": 1798259529,
         "url": "https://github.com/frizzoot/Scuro",
-        "score": 3,
-        "descendants": 0
+        "score": 5,
+        "descendants": 1
       },
-      "response_sha256": "17ba42adfe8e65defa4dade11106cbbb351bd92514536480143641f98beb9dd7",
+      "response_sha256": "ec47eca82fe8c0122eedfed9e672e065067e2f406d060baadab631f476170bbb",
       "source_id": "51057430"
     },
     {
@@ -626,24 +652,24 @@
       "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
       "source_url": "https://news.ycombinator.com/item?id=51050915",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:04.217854+00:00",
+      "fetched_at": "2026-12-26T12:53:12.461418+00:00",
       "published_at": "2026-12-25T16:15:17+00:00",
       "period": null,
       "product_url": "https://github.com/cr0sh/leo-public",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 33,
+      "metric_value": 40,
       "comments_count": 8,
       "evidence": {
         "id": 51050915,
         "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
         "time": 1798215317,
         "url": "https://github.com/cr0sh/leo-public",
-        "score": 33,
+        "score": 40,
         "descendants": 8
       },
-      "response_sha256": "901512445cd3189ea4a7b71e3f30141b44e5e50d1106bda3c23afc2a19143312",
+      "response_sha256": "60a54eb3593044da59874e4bbe3d45e18fb97f6edb6b9e890e05d7f516e1828f",
       "source_id": "51050915"
     },
     {
@@ -652,25 +678,77 @@
       "title": "Show HN: Open-source Pixel Art games harness",
       "source_url": "https://news.ycombinator.com/item?id=51048456",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:04.472723+00:00",
+      "fetched_at": "2026-12-26T12:53:12.725796+00:00",
       "published_at": "2026-12-25T11:34:31+00:00",
       "period": null,
       "product_url": "https://pixelart.studio/",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 81,
-      "comments_count": 53,
+      "metric_value": 92,
+      "comments_count": 55,
       "evidence": {
         "id": 51048456,
         "title": "Show HN: Open-source Pixel Art games harness",
         "time": 1798198471,
         "url": "https://pixelart.studio/",
-        "score": 81,
-        "descendants": 53
+        "score": 92,
+        "descendants": 55
       },
-      "response_sha256": "f68f3b6a2a785d3271c5a0b1dcf0de32e27919efa78db7626017d80bc030be91",
+      "response_sha256": "71983f6edc2b5bc3bf50dabe29a7b91c3250c9c49cc6e51b2febbc98e8091f35",
       "source_id": "51048456"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
+      "source_url": "https://news.ycombinator.com/item?id=51057166",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-26T12:53:12.984741+00:00",
+      "published_at": "2026-12-26T03:48:53+00:00",
+      "period": null,
+      "product_url": "https://github.com/ajensenwaud/sparkish",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 5,
+      "comments_count": 1,
+      "evidence": {
+        "id": 51057166,
+        "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks",
+        "time": 1798256933,
+        "url": "https://github.com/ajensenwaud/sparkish",
+        "score": 5,
+        "descendants": 1
+      },
+      "response_sha256": "ab23fc4b596542a11e19a91c8255258d2b69a009b0735d47c4609e4d302496fb",
+      "source_id": "51057166"
+    },
+    {
+      "source": "Show HN",
+      "record_type": "project_post",
+      "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+      "source_url": "https://news.ycombinator.com/item?id=51058513",
+      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
+      "fetched_at": "2026-12-26T12:53:13.246322+00:00",
+      "published_at": "2026-12-26T07:37:35+00:00",
+      "period": null,
+      "product_url": "https://github.com/sim-museum/serious-games-week",
+      "description": null,
+      "categories": [],
+      "metric_name": "Hacker News score",
+      "metric_value": 4,
+      "comments_count": 0,
+      "evidence": {
+        "id": 51058513,
+        "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+        "time": 1798270655,
+        "url": "https://github.com/sim-museum/serious-games-week",
+        "score": 4,
+        "descendants": 0
+      },
+      "response_sha256": "5ef2081a3b792d36bfd975a871ec31bb8e2151af250d972fcf11f352e0c5c27f",
+      "source_id": "51058513"
     },
     {
       "source": "Show HN",
@@ -678,103 +756,25 @@
       "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
       "source_url": "https://news.ycombinator.com/item?id=51051509",
       "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:04.735385+00:00",
+      "fetched_at": "2026-12-26T12:53:13.502702+00:00",
       "published_at": "2026-12-25T17:15:56+00:00",
       "period": null,
       "product_url": "https://github.com/ErikHellman/kiri/",
       "description": null,
       "categories": [],
       "metric_name": "Hacker News score",
-      "metric_value": 56,
-      "comments_count": 49,
+      "metric_value": 59,
+      "comments_count": 58,
       "evidence": {
         "id": 51051509,
         "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
         "time": 1798218956,
         "url": "https://github.com/ErikHellman/kiri/",
-        "score": 56,
-        "descendants": 49
+        "score": 59,
+        "descendants": 58
       },
-      "response_sha256": "d9c7f9dd569e7b71f038ab66cefd1fda1bbb14952fb9d464d8b5c4e435ff5bc3",
+      "response_sha256": "5ae9912dccafa213136a1691bc979f59a58a8ee43074629fa6be3616bbb3158f",
       "source_id": "51051509"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
-      "source_url": "https://news.ycombinator.com/item?id=51056604",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:05.001937+00:00",
-      "published_at": "2026-12-26T02:33:39+00:00",
-      "period": null,
-      "product_url": "https://github.com/answerwisedev/MailIsle",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 2,
-      "comments_count": 1,
-      "evidence": {
-        "id": 51056604,
-        "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
-        "time": 1798252419,
-        "url": "https://github.com/answerwisedev/MailIsle",
-        "score": 2,
-        "descendants": 1
-      },
-      "response_sha256": "0f6a7c2e24bab3fd787d4bed8041928fa9906c0129bbed28ccd0cab54e08da34",
-      "source_id": "51056604"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Linenbook – A lightweight, offline-first productivity app",
-      "source_url": "https://news.ycombinator.com/item?id=51056390",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:05.261081+00:00",
-      "published_at": "2026-12-26T02:01:44+00:00",
-      "period": null,
-      "product_url": "https://linenbook.pages.dev/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 2,
-      "comments_count": 0,
-      "evidence": {
-        "id": 51056390,
-        "title": "Show HN: Linenbook – A lightweight, offline-first productivity app",
-        "time": 1798250504,
-        "url": "https://linenbook.pages.dev/",
-        "score": 2,
-        "descendants": 0
-      },
-      "response_sha256": "d9c2ba84631cc0458760d254f0b840c7e0fbb076977de5ceb7e298fa1b49e25d",
-      "source_id": "51056390"
-    },
-    {
-      "source": "Show HN",
-      "record_type": "project_post",
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "source_url": "https://news.ycombinator.com/item?id=51051388",
-      "collection_url": "https://hacker-news.firebaseio.com/v0/showstories.json",
-      "fetched_at": "2026-12-26T06:16:05.539699+00:00",
-      "published_at": "2026-12-25T17:03:56+00:00",
-      "period": null,
-      "product_url": "https://microsprite.com/",
-      "description": null,
-      "categories": [],
-      "metric_name": "Hacker News score",
-      "metric_value": 49,
-      "comments_count": 13,
-      "evidence": {
-        "id": 51051388,
-        "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-        "time": 1798218236,
-        "url": "https://microsprite.com/",
-        "score": 49,
-        "descendants": 13
-      },
-      "response_sha256": "55e5653ae485c5e640d2efd201fe0756df3f5e98ad0b17af63a9f34298123a09",
-      "source_id": "51051388"
     }
   ],
   "limitations": [
